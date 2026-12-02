@@ -1,0 +1,4 @@
+# Local agent skills (not part of the website)
+.agents/
+.claude/
+skills-lock.json

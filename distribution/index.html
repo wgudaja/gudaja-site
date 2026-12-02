@@ -3,414 +3,251 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gudaja Distribution · Premium brands for the Polish market</title>
-<meta name="description" content="Gudaja Distribution imports and distributes premium brands in Poland: import, Polish compliance, selected retail partners and protection of the brand's channel.">
+<title>Gudaja Distribution · Premium brands in Poland</title>
+<meta name="description" content="Gudaja Distribution imports and sells premium brands in Poland. Founded by Wojciech Gudaja after 13 years inside European branded wholesale.">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Gudaja Distribution · Premium brands for the Polish market">
-<meta property="og:description" content="Import, compliance and selective retail for premium brands entering Poland.">
+<meta property="og:title" content="Gudaja Distribution">
+<meta property="og:description" content="Premium brands, imported and sold in Poland.">
 <meta property="og:image" content="https://gudaja.pl/distribution/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#09090A">
-<link rel="icon" href="gd-mark-nav.png" type="image/png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#f5f5f4">
+<link rel="icon" href="gd-ink.png" type="image/png">
 <style>
 :root{
-  --bg:#09090A; --bg2:#111113; --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
-  --text:#F2F1EE; --soft:#A6A4A0; --dim:#6E6C69;
-  --red:#D7192A; --red2:#FF3346;
-  --max:1320px; --gut:clamp(20px,5vw,72px);
-  --ease:cubic-bezier(.2,.7,.1,1);
+  --bg:#f5f5f4; --white:#fff; --ink:#1d1d1f; --grey:#6e6e73; --line:#d2d2d7;
+  --black:#000; --red:#c8102e;
+  --font:-apple-system,BlinkMacSystemFont,"SF Pro Display","SF Pro Text","Helvetica Neue","Segoe UI",Roboto,Arial,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
-html{color-scheme:dark;-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--text);font-family:'Archivo',system-ui,sans-serif;font-stretch:100%;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.47;letter-spacing:-.022em;-webkit-font-smoothing:antialiased}
 a{color:inherit;text-decoration:none}
-img{display:block;max-width:100%}
-.wrap{width:min(100% - 2*var(--gut),var(--max));margin-inline:auto}
-.display{font-stretch:118%;font-weight:600;letter-spacing:-.035em;line-height:.95}
-h2.display{font-size:clamp(38px,5.4vw,80px)}
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:14px;font-weight:500;color:var(--soft)}
-.eyebrow::before{content:"";width:22px;height:2px;background:var(--red);border-radius:2px}
-.lead{font-size:clamp(18px,1.5vw,21px);line-height:1.5;color:var(--soft);max-width:44ch}
-.red{color:var(--red2)}
-:focus-visible{outline:2px solid var(--red2);outline-offset:3px;border-radius:6px}
-.skip{position:fixed;left:16px;top:-80px;z-index:100;background:var(--text);color:var(--bg);padding:10px 16px;border-radius:999px;font-weight:600;transition:top .2s}
-.skip:focus{top:12px}
-
-/* buttons */
-.btn{display:inline-flex;align-items:center;gap:12px;height:54px;padding:0 26px;border-radius:999px;font-weight:600;font-size:16px;transition:transform .25s var(--ease),background .25s,border-color .25s,color .25s;white-space:nowrap}
-.btn svg{width:16px;height:16px;transition:transform .25s var(--ease)}
-.btn:hover svg{transform:translateX(4px)}
-.btn:active{transform:scale(.97)}
-.btn--red{background:var(--red);color:#fff}
-.btn--red:hover{background:var(--red2)}
-.btn--ghost{border:1px solid var(--line2);color:var(--text)}
-.btn--ghost:hover{border-color:var(--text)}
+img{display:block;max-width:100%;height:auto}
+.skip{position:fixed;left:12px;top:-60px;z-index:99;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;font-size:14px}
+.skip:focus{top:10px}
+:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
 
 /* nav */
-header{position:fixed;inset:0 0 auto;z-index:50;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
-header.solid{background:rgba(9,9,10,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-color:var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:24px}
-.logo{display:flex;align-items:center;gap:12px}
-.logo img{height:26px;width:auto}
-.logo b{font-stretch:125%;font-weight:600;letter-spacing:.18em;font-size:15px}
-.logo span{font-size:12px;color:var(--soft);letter-spacing:.12em;font-stretch:115%}
-.links{display:flex;align-items:center;gap:34px;font-size:15px;color:var(--soft)}
-.links a{position:relative;transition:color .2s}
-.links a:hover{color:var(--text)}
-.links a::after{content:"";position:absolute;left:0;right:100%;bottom:-6px;height:1px;background:var(--red2);transition:right .25s var(--ease)}
-.links a:hover::after{right:0}
-.right{display:flex;align-items:center;gap:14px}
-.lang{display:flex;border:1px solid var(--line2);border-radius:999px;padding:3px}
-.lang button{background:none;border:0;color:var(--soft);font:inherit;font-size:13px;font-weight:600;padding:6px 11px;border-radius:999px;cursor:pointer;min-width:40px;min-height:32px}
-.lang button[aria-pressed="true"]{background:var(--text);color:var(--bg)}
-.nav .btn{height:44px;padding:0 20px;font-size:15px}
-@media(max-width:1020px){.links{display:none}}
-@media(max-width:620px){.nav .btn{display:none}.logo span{display:none}}
+.nav{position:sticky;top:0;z-index:50;height:48px;background:rgba(245,245,244,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav .in{max-width:1024px;margin:0 auto;height:100%;padding:0 22px;display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:-.01em}
+.nav img{height:15px;width:auto}
+.nav ul{display:flex;gap:34px;list-style:none;color:rgba(29,29,31,.8)}
+.nav ul a:hover,.nav .lang:hover{color:var(--ink)}
+.nav .lang{background:none;border:0;font:inherit;color:rgba(29,29,31,.8);cursor:pointer;padding:12px 0 12px 12px}
+@media(max-width:700px){.nav ul{display:none}}
+
+/* type */
+.center{text-align:center}
+h1{font-size:clamp(44px,6.4vw,80px);font-weight:600;letter-spacing:-.015em;line-height:1.05}
+.sub{font-size:clamp(21px,2.2vw,28px);font-weight:400;letter-spacing:.004em;line-height:1.2;margin-top:10px}
+h2{font-size:clamp(36px,4.6vw,56px);font-weight:600;letter-spacing:-.005em;line-height:1.07}
+.body{font-size:clamp(17px,1.5vw,21px);line-height:1.4;color:var(--grey);max-width:640px;margin:18px auto 0;letter-spacing:.011em}
+.links{display:flex;gap:30px;justify-content:center;align-items:center;margin-top:22px;font-size:clamp(17px,1.4vw,19px)}
+.links a{color:var(--red)}
+.links a:hover{text-decoration:underline;text-underline-offset:3px}
+.links a::after{content:" ›";}
+.btn{display:inline-block;background:var(--red);color:#fff!important;padding:11px 22px;border-radius:980px;font-size:17px}
+.btn::after{content:""!important}
+.btn:hover{background:#a50d26;text-decoration:none!important}
 
 /* hero */
-.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;padding:140px 0 56px;overflow:hidden;isolation:isolate}
-.hero::before{content:"";position:absolute;inset:-20% -10% auto auto;width:min(1100px,110vw);aspect-ratio:1;background:radial-gradient(closest-side,rgba(215,25,42,.22),rgba(215,25,42,.06) 55%,transparent 72%);z-index:-1;filter:blur(10px)}
-.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,transparent 60%,var(--bg) 100%)}
-.mark{position:absolute;right:max(var(--gut),calc((100vw - var(--max))/2));top:44%;width:min(44vw,640px);transform:translateY(-50%);z-index:-1;perspective:1000px}
-.mark__in{position:relative;transition:transform .6s var(--ease);will-change:transform}
-.mark img{width:100%;height:auto;filter:drop-shadow(0 40px 60px rgba(0,0,0,.6))}
-.mark__shine{position:absolute;inset:0;-webkit-mask:url(gd-mark.png) center/100% 100% no-repeat;mask:url(gd-mark.png) center/100% 100% no-repeat;background:linear-gradient(105deg,transparent 35%,rgba(255,255,255,.55) 48%,transparent 60%);background-size:250% 100%;background-position:120% 0;animation:shine 7s var(--ease) 1.2s infinite;mix-blend-mode:overlay}
-@keyframes shine{0%{background-position:120% 0}35%,100%{background-position:-20% 0}}
-.hero__grid{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:end}
-.hero h1{grid-column:1/span 7;font-size:clamp(44px,6.6vw,108px)}
-.hero .lead{grid-column:1/span 5;margin-top:36px}
-.hero .ctas{grid-column:1/span 7;display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
-.hero__foot{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr);margin-top:80px;border-top:1px solid var(--line)}
-.hero__foot div{padding:22px 24px 0 0;display:flex;gap:14px;align-items:baseline}
-.hero__foot div+div{padding-left:24px;border-left:1px solid var(--line)}
-.hero__foot i{font-style:normal;color:var(--red2);font-weight:600;font-size:14px}
-.hero__foot span{color:var(--soft);font-size:15px}
-.hero__foot b{color:var(--text);font-weight:500}
-@media(max-width:860px){
-  .hero{flex-direction:column;align-items:stretch;padding-top:110px}
-  .mark{position:relative;right:auto;top:auto;transform:none;width:min(72vw,380px);margin:0 var(--gut) 32px}
-  .hero__wrap{display:flex;flex-direction:column}
-  .hero h1,.hero .lead,.hero .ctas{grid-column:1/-1}
-  .hero__foot{grid-template-columns:1fr;margin-top:48px}
-  .hero__foot div,.hero__foot div+div{padding:16px 0;border-left:0;border-bottom:1px solid var(--line)}
-  .ctas .btn{flex:1 1 100%;justify-content:center}
-}
+.hero{padding:72px 22px 0}
+.hero figure{max-width:1440px;margin:56px auto 0;padding:0 22px}
+.hero figure img{width:100%;border-radius:28px;aspect-ratio:2400/1179;object-fit:cover}
+@media(max-width:700px){.hero figure{padding:0}.hero figure img{border-radius:20px;aspect-ratio:4/3.4;object-position:50% 20%}}
 
 /* sections */
-section{padding:clamp(72px,8.5vw,128px) 0;position:relative}
-.head{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;margin-bottom:clamp(48px,6vw,88px);align-items:end}
-.head > div{grid-column:1/span 7;display:grid;gap:22px}
-.head .lead{grid-column:9/span 4}
-@media(max-width:900px){.head > div,.head .lead{grid-column:1/-1}}
+section{padding:120px 22px}
+.dark{background:var(--black);color:#f5f5f7}
+.dark .body{color:#a1a1a6}
+.big{font-size:clamp(84px,15vw,200px);font-weight:600;letter-spacing:-.04em;line-height:.9;background:linear-gradient(180deg,#fff 30%,#8a8a8f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.big + p{font-size:clamp(24px,2.6vw,34px);font-weight:600;margin-top:12px}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);max-width:980px;margin:84px auto 0;border-top:1px solid #333}
+.facts div{padding:28px 20px 0;text-align:center}
+.facts b{display:block;font-size:clamp(32px,3.4vw,44px);font-weight:600;letter-spacing:-.02em}
+.facts span{display:block;color:#a1a1a6;font-size:15px;margin-top:6px;letter-spacing:0}
+@media(max-width:700px){.facts{grid-template-columns:1fr}.facts div{padding:24px 0;border-bottom:1px solid #222}}
 
-/* services bento */
-.bento{display:grid;grid-template-columns:repeat(12,1fr);gap:16px}
-.card{position:relative;background:var(--bg2);border:1px solid var(--line);border-radius:24px;padding:clamp(26px,3vw,40px);overflow:hidden;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;transition:border-color .3s,transform .4s var(--ease)}
-.card:hover{border-color:var(--line2);transform:translateY(-3px)}
-.card::before{content:"";position:absolute;inset:0;background:radial-gradient(480px circle at var(--mx,50%) var(--my,0%),rgba(215,25,42,.14),transparent 60%);opacity:0;transition:opacity .35s;pointer-events:none}
-.card:hover::before{opacity:1}
-.card h3{font-stretch:112%;font-weight:600;font-size:clamp(24px,2.2vw,32px);letter-spacing:-.02em;line-height:1.1}
-.card p{color:var(--soft);max-width:40ch;margin-top:12px}
-.card .n{font-size:14px;font-weight:600;color:var(--dim)}
-.card ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
-.card li{font-size:14px;color:var(--soft);border:1px solid var(--line2);border-radius:999px;padding:6px 14px}
-.c1{grid-column:span 7}.c2{grid-column:span 5}.c3{grid-column:span 5}.c4{grid-column:span 7}
-.c4{background:linear-gradient(140deg,#1a0b0d,#111113 60%)}
-@media(max-width:900px){.c1,.c2,.c3,.c4{grid-column:1/-1}.card{min-height:0;gap:28px}}
+/* route */
+.route{max-width:980px;margin:72px auto 0;position:relative}
+.route ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.route ol::before{content:"";position:absolute;left:10%;right:10%;top:7px;height:2px;background:var(--line)}
+.route ol::after{content:"";position:absolute;left:10%;top:7px;height:2px;width:0;background:var(--red);transition:width 1.6s cubic-bezier(.3,.7,.2,1)}
+.route.in ol::after{width:80%}
+.route li{text-align:center;position:relative;padding-top:34px}
+.route li::before{content:"";position:absolute;left:50%;top:0;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:border-color .4s,background .4s}
+.route.in li::before{border-color:var(--red);background:var(--red)}
+.route.in li:nth-child(1)::before{transition-delay:.1s}.route.in li:nth-child(2)::before{transition-delay:.45s}.route.in li:nth-child(3)::before{transition-delay:.8s}.route.in li:nth-child(4)::before{transition-delay:1.15s}.route.in li:nth-child(5)::before{transition-delay:1.5s}
+.route b{display:block;font-size:19px;font-weight:600}
+.route span{display:block;color:var(--grey);font-size:14px;margin-top:4px;letter-spacing:0;padding:0 6px}
+@media(max-width:700px){.route ol{grid-template-columns:1fr;gap:26px;text-align:left}.route ol::before,.route ol::after{left:7px;right:auto;top:8px;bottom:8px;width:2px;height:auto}.route.in ol::after{width:2px;height:calc(100% - 16px)}.route li{text-align:left;padding:0 0 0 40px}.route li::before{left:0;margin:0}.route span{padding:0}}
 
-/* process */
-.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;border-top:1px solid var(--line);position:relative}
-.steps::before{content:"";position:absolute;left:0;top:-1px;height:2px;width:var(--prog,0%);background:var(--red);transition:width 1.4s var(--ease)}
-.step{padding:32px 28px 0 0}
-.step+.step{padding-left:28px;border-left:1px solid var(--line)}
-.step .num{font-stretch:125%;font-weight:600;font-size:56px;line-height:1;color:transparent;-webkit-text-stroke:1px var(--line2);margin-bottom:28px;transition:color .5s,-webkit-text-stroke-color .5s}
-.step.on .num{color:var(--text);-webkit-text-stroke-color:transparent}
-.step h3{font-stretch:112%;font-weight:600;font-size:22px;letter-spacing:-.01em;margin-bottom:10px}
-.step p{color:var(--soft);font-size:16px}
-@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step:nth-child(3){padding-left:0;border-left:0}.step{padding-bottom:36px}}
-@media(max-width:560px){.steps{grid-template-columns:1fr}.step,.step+.step{padding:28px 0;border-left:0;border-bottom:1px solid var(--line)}}
+/* tiles */
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;max-width:1464px;margin:0 auto}
+.tile{border-radius:28px;min-height:640px;padding:64px 40px;text-align:center;display:flex;flex-direction:column;align-items:center;overflow:hidden;position:relative}
+.tile .k{font-size:clamp(17px,1.5vw,21px);font-weight:600;color:var(--grey)}
+.tile h2{margin-top:8px;font-size:clamp(32px,3.6vw,48px)}
+.tile .body{font-size:clamp(17px,1.3vw,19px)}
+.t1{background:var(--white)}
+.t2{background:var(--black);color:#f5f5f7}.t2 .k,.t2 .body{color:#a1a1a6}
+.tile .art{margin-top:auto;width:100%;display:flex;justify-content:center;padding-top:48px}
+.list{list-style:none;width:min(100%,460px);text-align:left;margin-top:auto;padding-top:40px}
+.list li{padding:15px 0;border-top:1px solid var(--line);font-size:17px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}.list li b{white-space:nowrap}.list li span{text-align:right}
+.list li span{color:var(--grey)}
+.t2 .list li{border-color:#2a2a2c}
+.t2 .list li span{color:#86868b}
+@media(max-width:860px){.tiles{grid-template-columns:1fr}.tile{min-height:0;padding:56px 24px}}
 
-/* focus categories */
-.cats{border-top:1px solid var(--line)}
-.cat{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center;padding:34px 0;border-bottom:1px solid var(--line);transition:padding .35s var(--ease)}
-.cat:hover{padding-left:12px}
-.cat h3{grid-column:1/span 6;font-stretch:120%;font-weight:600;font-size:clamp(30px,4vw,58px);letter-spacing:-.03em;line-height:1;transition:color .3s}
-.cat:hover h3{color:var(--red2)}
-.cat p{grid-column:7/span 4;color:var(--soft)}
-.cat .tag{grid-column:11/span 2;justify-self:end;font-size:13px;font-weight:600;padding:7px 14px;border-radius:999px;border:1px solid var(--line2);color:var(--soft);white-space:nowrap}
-.cat .tag.now{border-color:var(--red);color:#fff;background:rgba(215,25,42,.18)}
-@media(max-width:900px){.cat h3,.cat p{grid-column:1/-1}.cat .tag{grid-column:1/-1;justify-self:start}}
+/* category */
+.cat{background:var(--white)}
+.cat .k{font-size:clamp(17px,1.5vw,21px);font-weight:600;color:var(--red)}
 
-/* retail split */
-.split{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:start}
-.split > .l{grid-column:1/span 5;position:sticky;top:120px;display:grid;gap:22px}
-.split > .r{grid-column:7/span 6}
-.list{list-style:none;border-top:1px solid var(--line)}
-.list li{display:grid;grid-template-columns:48px 1fr;gap:8px 16px;padding:28px 0;border-bottom:1px solid var(--line)}
-.list svg{width:28px;height:28px;color:var(--red2);grid-row:span 2;margin-top:2px}
-.list b{font-weight:600;font-size:19px;font-stretch:108%}
-.list span{color:var(--soft)}
-@media(max-width:900px){.split > .l,.split > .r{grid-column:1/-1;position:static}.split > .r{margin-top:32px}}
-
-/* founder */
-.founder{display:grid;grid-template-columns:repeat(12,1fr);gap:24px;align-items:center}
-.founder figure{grid-column:1/span 5;border-radius:24px;overflow:hidden;aspect-ratio:4/5;background:var(--bg2);position:relative}
-.founder figure img{width:100%;height:100%;object-fit:cover;object-position:50% 25%;filter:grayscale(1) contrast(1.05) brightness(.92);transition:filter .6s,transform .8s var(--ease)}
-.founder figure:hover img{filter:grayscale(.2);transform:scale(1.02)}
-.founder .txt{grid-column:7/span 6;display:grid;gap:26px}
-.founder blockquote{font-stretch:112%;font-weight:500;font-size:clamp(26px,2.6vw,38px);line-height:1.2;letter-spacing:-.02em}
-.founder .who{color:var(--soft)}
-.founder .who b{color:var(--text);font-weight:600}
-.textlink{display:inline-flex;gap:10px;align-items:center;font-weight:600;border-bottom:1px solid var(--line2);padding-bottom:4px;width:max-content;transition:border-color .2s}
-.textlink:hover{border-color:var(--red2)}
-@media(max-width:900px){.founder figure,.founder .txt{grid-column:1/-1}.founder figure{max-width:460px}}
+/* quote */
+.quote blockquote{font-size:clamp(26px,3vw,40px);font-weight:600;line-height:1.2;max-width:900px;margin:0 auto;letter-spacing:-.01em}
+.quote cite{display:block;font-style:normal;color:var(--grey);margin-top:22px;font-size:17px}
 
 /* contact */
-.contact{padding-bottom:64px}
-.cta{border-radius:32px;background:radial-gradient(900px 500px at 85% 0%,rgba(215,25,42,.35),transparent 60%),var(--bg2);border:1px solid var(--line);padding:clamp(36px,6vw,88px);display:grid;gap:40px;overflow:hidden;position:relative}
-.cta h2{font-size:clamp(40px,6.4vw,104px);max-width:12ch}
-.cta .row{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
-.cta .meta{display:flex;flex-wrap:wrap;gap:12px 36px;color:var(--soft);font-size:15px;padding-top:28px;border-top:1px solid var(--line)}
-.cta .meta a:hover{color:var(--text)}
-footer{padding:36px 0 48px;color:var(--dim);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-footer img{height:20px;opacity:.85}
+.contact{padding-top:40px}
+.contact .mail{display:inline-block;font-size:clamp(34px,5.6vw,72px);font-weight:600;letter-spacing:-.02em;margin-top:26px;border-bottom:3px solid transparent;transition:border-color .25s}
+.contact .mail:hover{border-color:var(--red)}
+.contact .meta{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;margin-top:26px;color:var(--grey)}
+.contact .meta a:hover{color:var(--ink)}
 
-/* reveal */
-.js .rv{opacity:0;transform:translateY(28px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+footer{border-top:1px solid var(--line);margin:0 auto;max-width:980px;padding:18px 22px 40px;font-size:12px;color:var(--grey);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;letter-spacing:-.01em}
+footer a:hover{color:var(--ink);text-decoration:underline}
+
+/* motion: fade up once; scroll-linked scale on the portrait where supported */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
-.js .hero .rv{transition-duration:1.1s}
-@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.js .rv{opacity:1;transform:none}}
+@supports (animation-timeline: view()){
+  .hero figure img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+  @keyframes settle{from{transform:scale(.92);filter:grayscale(1) brightness(.85)}to{transform:scale(1);filter:grayscale(1) brightness(1)}}
+}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.hero figure img{animation:none!important}.route ol::after,.route li::before{transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
 <a class="skip" href="#main" data-i="skip">Skip to content</a>
 
-<header id="hdr">
-  <div class="wrap nav">
-    <a class="logo" href="#top" aria-label="Gudaja Distribution, home">
-      <img src="gd-mark-nav.png" alt="" width="63" height="26"><b translate="no">GUDAJA</b><span translate="no">DISTRIBUTION</span>
-    </a>
-    <nav class="links" aria-label="Main">
-      <a href="#services" data-i="n1">What we do</a>
-      <a href="#process" data-i="n2">How we work</a>
-      <a href="#categories" data-i="n3">Categories</a>
-      <a href="#retail" data-i="n4">For retailers</a>
-    </nav>
-    <div class="right">
-      <div class="lang" role="group" aria-label="Language">
-        <button type="button" data-lang="en" aria-pressed="true">EN</button>
-        <button type="button" data-lang="pl" aria-pressed="false">PL</button>
-      </div>
-      <a class="btn btn--red" href="#contact" data-i="nav_cta">Talk to us</a>
-    </div>
+<nav class="nav" aria-label="Main">
+  <div class="in">
+    <a href="#top" aria-label="Gudaja Distribution"><img src="gd-ink.png" alt="" width="37" height="15"></a>
+    <ul>
+      <li><a href="#brands" data-i="n1">For brands</a></li>
+      <li><a href="#retail" data-i="n2">For retailers</a></li>
+      <li><a href="#about" data-i="n3">About</a></li>
+      <li><a href="#contact" data-i="n4">Contact</a></li>
+    </ul>
+    <button class="lang" type="button" id="lang" aria-label="Zmień język na polski">Polski</button>
   </div>
-</header>
+</nav>
 
 <main id="main">
-<section class="hero" id="top" aria-labelledby="h1">
-  <div class="mark" aria-hidden="true"><div class="mark__in" id="mark"><img src="gd-mark.png" alt="" width="502" height="206" fetchpriority="high"><div class="mark__shine"></div></div></div>
-  <div class="wrap hero__wrap">
-    <div class="hero__grid">
-      <h1 id="h1" class="display rv" data-ih="h1">Premium brands,<br>placed <span class="red">right</span><br>in Poland.</h1>
-      <p class="lead rv" data-i="h_lead">Gudaja Distribution imports, registers and sells premium brands in Poland. One partner from the border to the shelf, with the channel kept under control.</p>
-      <div class="ctas rv">
-        <a class="btn btn--red" href="#contact"><span data-i="cta1">Bring your brand to Poland</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
-        <a class="btn btn--ghost" href="#retail" data-i="cta2">I'm a retailer</a>
-      </div>
-      <div class="hero__foot rv">
-        <div><i>01</i><span data-ih="f1"><b>Import</b> and Polish compliance</span></div>
-        <div><i>02</i><span data-ih="f2"><b>Selective</b> retail and e-commerce</span></div>
-        <div><i>03</i><span data-ih="f3"><b>Channel</b> and price monitoring</span></div>
-      </div>
-    </div>
-  </div>
-</section>
+  <section class="hero center" id="top" aria-labelledby="h1">
+    <h1 id="h1" class="rv" translate="no">Gudaja Distribution</h1>
+    <p class="sub rv" data-i="sub">Premium brands, imported and sold in Poland.</p>
+    <div class="links rv"><a class="btn" href="#contact" data-i="l1">Talk to us</a><a href="#brands" data-i="l2">How it works</a></div>
+    <figure class="rv"><img src="portrait-wide.jpg" srcset="portrait-wide-1200.jpg 1200w, portrait-wide.jpg 2400w" sizes="(min-width:1440px) 1396px, 100vw" alt="Wojciech Gudaja, founder of Gudaja Distribution" width="2400" height="1179" fetchpriority="high"></figure>
+  </section>
 
-<section id="services" aria-labelledby="s1">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="eyebrow" data-i="s1_e">What we do</span><h2 id="s1" class="display rv" data-i="s1_h">Everything after the border.</h2></div>
-      <p class="lead rv" data-i="s1_l">You ship to one company in Poland. We take care of the rest, and report back every month.</p>
+  <section class="dark center" id="about" aria-labelledby="a-h">
+    <p class="big rv" id="a-h" data-i="years">13 years</p>
+    <p class="rv" data-i="years_s">inside European branded wholesale.</p>
+    <p class="body rv" data-i="years_b">Wojciech Gudaja ran distribution in Central and Eastern Europe from the inside, then advised brands on keeping control of it. Gudaja Distribution puts both into one company.</p>
+    <div class="facts rv">
+      <div><b>60+</b><span data-i="f1">international brands handled in the channel</span></div>
+      <div><b data-i="f2b">Both sides</b><span data-i="f2">distributor and brand protection</span></div>
+      <div><b>PL · EN · DE</b><span data-i="f3">working languages</span></div>
     </div>
-    <div class="bento">
-      <article class="card c1 rv">
-        <span class="n">01</span>
-        <div><h3 data-i="c1_h">Import and compliance</h3><p data-i="c1_p">Customs, excise where it applies, Polish labels and instructions, and the EU product safety documentation (GPSR).</p></div>
-      </article>
-      <article class="card c2 rv">
-        <span class="n">02</span>
-        <div><h3 data-i="c2_h">Warehouse and logistics</h3><p data-i="c2_p">Stock held in Poland, delivered to shops and online orders across the country.</p></div>
-      </article>
-      <article class="card c3 rv">
-        <span class="n">03</span>
-        <div><h3 data-i="c3_h">Sales and retail partners</h3><p data-i="c3_p">Specialist shops, chains and online stores chosen for the brand, with staff trained at launch.</p></div>
-      </article>
-      <article class="card c4 rv">
-        <span class="n">04</span>
-        <div><h3 data-i="c4_h">Channel protection</h3><p data-i="c4_p">We watch marketplaces and online prices, trace stock that leaves the network and act on it, within EU competition law.</p></div>
-        <ul><li data-i="t1">Marketplace monitoring</li><li data-i="t2">Reseller vetting</li><li data-i="t3">Monthly reports</li></ul>
-      </article>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="process" aria-labelledby="s2">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="eyebrow" data-i="s2_e">How we work</span><h2 id="s2" class="display rv" data-i="s2_h">From first call to first shelf.</h2></div>
-      <p class="lead rv" data-i="s2_l">Four steps, agreed in writing. No verbal arrangements.</p>
+  <section class="center" id="brands" aria-labelledby="b-h">
+    <h2 id="b-h" class="rv" data-i="b_h">From the border to the shelf.</h2>
+    <p class="body rv" data-i="b_b">You ship to one company in Poland. We handle everything after that, and report back every month.</p>
+    <div class="route" id="route">
+      <ol>
+        <li><b data-i="r1">Import</b><span data-i="r1s">Customs and excise</span></li>
+        <li><b data-i="r2">Compliance</b><span data-i="r2s">Polish labels and GPSR file</span></li>
+        <li><b data-i="r3">Warehouse</b><span data-i="r3s">Stock held in Poland</span></li>
+        <li><b data-i="r4">Retail</b><span data-i="r4s">Selected shops and online</span></li>
+        <li><b data-i="r5">Control</b><span data-i="r5s">Prices and marketplaces watched</span></li>
+      </ol>
     </div>
-    <div class="steps" id="steps">
-      <div class="step"><div class="num">01</div><h3 data-i="p1h">Market check</h3><p data-i="p1p">Where your product already appears in Poland, at what price, and who should sell it.</p></div>
-      <div class="step"><div class="num">02</div><h3 data-i="p2h">Terms</h3><p data-i="p2p">Territory, targets, recommended prices, reporting and exit terms.</p></div>
-      <div class="step"><div class="num">03</div><h3 data-i="p3h">Launch</h3><p data-i="p3p">Compliance, first stock, first partners trained, materials in Polish.</p></div>
-      <div class="step"><div class="num">04</div><h3 data-i="p4h">Growth</h3><p data-i="p4p">Replenishment, new partners and a monthly report on sales and the market.</p></div>
-    </div>
-  </div>
-</section>
+  </section>
 
-<section id="categories" aria-labelledby="s3">
-  <div class="wrap">
-    <div class="head">
-      <div><span class="eyebrow" data-i="s3_e">Categories</span><h2 id="s3" class="display rv" data-i="s3_h">Where we are building the portfolio.</h2></div>
-      <p class="lead rv" data-i="s3_l">A few categories, done properly. Products that justify their price and deserve the right shelf.</p>
-    </div>
-    <div class="cats">
-      <div class="cat rv"><h3 data-i="k1h">Pet travel and safety</h3><p data-i="k1p">Equipment for owners who travel with their dogs and expect it to protect them.</p><span class="tag now" data-i="k_now">In talks</span></div>
-      <div class="cat rv"><h3 data-i="k2h">Outdoor and active</h3><p data-i="k2p">Gear for people who use it hard and buy it once.</p><span class="tag" data-i="k_open">Open</span></div>
-      <div class="cat rv"><h3 data-i="k3h">Home and design</h3><p data-i="k3p">Objects for the home with a story, a maker and a reason to cost more.</p><span class="tag" data-i="k_open">Open</span></div>
-    </div>
-  </div>
-</section>
-
-<section id="retail" aria-labelledby="s4">
-  <div class="wrap split">
-    <div class="l">
-      <span class="eyebrow" data-i="s4_e">For retailers</span>
-      <h2 id="s4" class="display rv" data-i="s4_h">Stock from the official source.</h2>
-      <p class="lead rv" data-i="s4_l">We work with shops that present a brand well, in store and online.</p>
-      <div><a class="btn btn--ghost" href="mailto:wg@gudaja.pl?subject=Retail%20partnership" data-i="s4_b">Become a partner</a></div>
-    </div>
-    <div class="r">
+  <div class="tiles" id="retail">
+    <article class="tile t1 rv">
+      <p class="k" data-i="t1k">For brands</p>
+      <h2 data-i="t1h">One partner for Poland.</h2>
+      <p class="body" data-i="t1b">Import, sales and channel protection under one contract, with the terms agreed in writing before the first order.</p>
+      <div class="links"><a href="mailto:wg@gudaja.pl?subject=Brand%20distribution%20in%20Poland" data-i="t1l">Start a conversation</a></div>
       <ul class="list">
-        <li><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 3l9 4v6c0 6-4 10-9 12-5-2-9-6-9-12V7z"/><path d="M10 14l3 3 5-6"/></svg><b data-i="r1h">Authorised stock</b><span data-i="r1p">Every unit from the brand through the official channel, with a warranty valid in Poland.</span></li>
-        <li><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="4" width="18" height="20" rx="2"/><path d="M9 10h10M9 14h10M9 18h6"/></svg><b data-i="r2h">Polish paperwork</b><span data-i="r2p">Invoices in PLN, Polish documentation and a supplier you can call.</span></li>
-        <li><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="14" cy="10" r="4"/><path d="M6 24c0-5 4-8 8-8s8 3 8 8"/></svg><b data-i="r3h">Launch support</b><span data-i="r3p">Staff training, product materials and point-of-sale support in Polish.</span></li>
-        <li><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l6-6 4 4 10-10"/><path d="M18 8h6v6"/></svg><b data-i="r4h">A network that holds</b><span data-i="r4p">We supply authorised partners only, so the brand you invest in is not sold off by unauthorised traders.</span></li>
+        <li data-i-li="1"><b data-i="t1a">Market check</b><span data-i="t1as">before any contract</span></li>
+        <li><b data-i="t1c">Monthly report</b><span data-i="t1cs">sell-in, sell-out, prices</span></li>
+        <li><b data-i="t1d">Recommended prices</b><span data-i="t1ds">within EU competition law</span></li>
       </ul>
-    </div>
+    </article>
+    <article class="tile t2 rv">
+      <p class="k" data-i="t2k">For retailers</p>
+      <h2 data-i="t2h">Stock from the official source.</h2>
+      <p class="body" data-i="t2b">Authorised stock, Polish invoices and documents, and a supplier who answers the phone.</p>
+      <div class="links"><a href="mailto:wg@gudaja.pl?subject=Retail%20partnership" data-i="t2l">Become a partner</a></div>
+      <div class="art"><img src="gd-mark.png" alt="" width="502" height="206" loading="lazy" style="width:min(70%,360px)"></div>
+    </article>
   </div>
-</section>
 
-<section id="about" aria-labelledby="s5">
-  <div class="wrap founder">
-    <figure class="rv"><img src="founder.jpg" alt="Wojciech Gudaja" width="900" height="900" loading="lazy"></figure>
-    <div class="txt">
-      <span class="eyebrow" data-i="s5_e">Who runs it</span>
-      <blockquote id="s5" class="rv" data-i="s5_q">“I spent years helping brands find out where their products leak out of the network. Now I build the network myself.”</blockquote>
-      <p class="who rv"><b translate="no">Wojciech Gudaja</b> · <span data-i="s5_r">Founder, Katowice</span></p>
-      <p class="rv" style="color:var(--soft)" data-i="s5_p">Before distribution, Wojciech advised brands on distribution control in Central and Eastern Europe: unauthorised distribution, parallel trade and grey-market exposure.</p>
-      <a class="textlink rv" href="/" data-i="s5_l">Gudaja advisory →</a>
-    </div>
-  </div>
-</section>
+  <section class="cat center" aria-labelledby="c-h">
+    <p class="k rv" data-i="c_k">First category</p>
+    <h2 id="c-h" class="rv" data-i="c_h">Pet travel and safety.</h2>
+    <p class="body rv" data-i="c_b">Equipment that keeps dogs safe on the road, for owners who will pay for it. Further premium categories will follow, one at a time.</p>
+  </section>
 
-<section class="contact" id="contact" aria-labelledby="s6">
-  <div class="wrap">
-    <div class="cta rv">
-      <span class="eyebrow" data-i="s6_e">Contact</span>
-      <h2 id="s6" class="display" data-i="s6_h">Let’s talk about Poland.</h2>
-      <p class="lead" data-i="s6_l">Tell us about your brand and where it sells today. We reply personally.</p>
-      <div class="row">
-        <a class="btn btn--red" href="mailto:wg@gudaja.pl?subject=Brand%20distribution%20in%20Poland"><span>wg@gudaja.pl</span><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg></a>
-        <a class="btn btn--ghost" href="tel:+48728985426">+48 728 985 426</a>
-      </div>
-      <div class="meta"><span data-i="s6_m1">Gudaja Distribution · Katowice, Poland</span><a href="https://www.linkedin.com/in/wojciechgudaja" target="_blank" rel="noopener">LinkedIn ↗</a></div>
+  <section class="quote center" aria-label="Quote">
+    <blockquote class="rv" data-i="q">“Thirteen years running distribution from the inside. That is the basis for the work.”</blockquote>
+    <cite class="rv" translate="no">Wojciech Gudaja</cite>
+  </section>
+
+  <section class="contact center" id="contact" aria-labelledby="k-h">
+    <h2 id="k-h" class="rv" data-i="k_h">Bring your brand to Poland.</h2>
+    <a class="mail rv" href="mailto:wg@gudaja.pl?subject=Brand%20distribution%20in%20Poland" translate="no">wg@gudaja.pl</a>
+    <div class="meta rv">
+      <a href="tel:+48728985426">+48 728 985 426</a>
+      <a href="https://www.linkedin.com/in/wojciechgudaja" target="_blank" rel="noopener">LinkedIn</a>
+      <span data-i="k_loc">Katowice, Poland</span>
     </div>
-  </div>
-</section>
+  </section>
 </main>
 
 <footer>
-  <div class="wrap">
-    <img src="gd-mark-nav.png" alt="Gudaja" width="49" height="20" loading="lazy">
-    <span translate="no">© 2026 Gudaja Distribution</span>
-  </div>
+  <span>© 2026 Gudaja Distribution</span>
+  <a href="/" data-i="ft">Gudaja distribution control advisory</a>
 </footer>
 
 <script>
 const PL={
-  skip:"Przejdź do treści",n1:"Co robimy",n2:"Jak pracujemy",n3:"Kategorie",n4:"Dla sklepów",nav_cta:"Porozmawiajmy",
-  h1:'Marki premium,<br>wprowadzone <span class="red">dobrze</span><br>do Polski.',
-  h_lead:"Gudaja Distribution importuje, rejestruje i sprzedaje marki premium w Polsce. Jeden partner od granicy do półki, z kanałem sprzedaży pod kontrolą.",
-  cta1:"Wprowadź markę do Polski",cta2:"Jestem sprzedawcą",
-  f1:"<b>Import</b> i zgodność z polskimi przepisami",f2:"<b>Selektywna</b> sprzedaż i e-commerce",f3:"<b>Kontrola</b> kanału i cen",
-  s1_e:"Co robimy",s1_h:"Wszystko po przekroczeniu granicy.",s1_l:"Wysyłasz towar do jednej firmy w Polsce. Resztą zajmujemy się my i co miesiąc raportujemy.",
-  c1_h:"Import i zgodność",c1_p:"Cło, akcyza tam, gdzie dotyczy, polskie etykiety i instrukcje oraz dokumentacja bezpieczeństwa UE (GPSR).",
-  c2_h:"Magazyn i logistyka",c2_p:"Towar w Polsce, dostarczany do sklepów i klientów internetowych w całym kraju.",
-  c3_h:"Sprzedaż i partnerzy",c3_p:"Sklepy specjalistyczne, sieci i sklepy internetowe dobrane do marki, z przeszkolonym personelem.",
-  c4_h:"Ochrona kanału",c4_p:"Monitorujemy marketplace i ceny online, śledzimy towar, który wycieka z sieci, i reagujemy, w granicach prawa konkurencji UE.",
-  t1:"Monitoring marketplace",t2:"Weryfikacja sprzedawców",t3:"Raporty miesięczne",
-  s2_e:"Jak pracujemy",s2_h:"Od pierwszej rozmowy do pierwszej półki.",s2_l:"Cztery kroki, spisane w umowie. Bez ustaleń ustnych.",
-  p1h:"Analiza rynku",p1p:"Gdzie produkt już jest w Polsce, po jakiej cenie i kto powinien go sprzedawać.",
-  p2h:"Warunki",p2p:"Terytorium, cele, ceny rekomendowane, raportowanie i warunki zakończenia.",
-  p3h:"Start",p3p:"Zgodność, pierwszy towar, pierwsi partnerzy przeszkoleni, materiały po polsku.",
-  p4h:"Rozwój",p4p:"Uzupełnienia, nowi partnerzy i miesięczny raport ze sprzedaży i rynku.",
-  s3_e:"Kategorie",s3_h:"Gdzie budujemy portfolio.",s3_l:"Kilka kategorii, zrobionych porządnie. Produkty, które bronią swojej ceny i zasługują na właściwą półkę.",
-  k1h:"Podróże i bezpieczeństwo zwierząt",k1p:"Sprzęt dla właścicieli, którzy podróżują z psem i oczekują, że go ochroni.",
-  k2h:"Outdoor i aktywność",k2p:"Sprzęt dla ludzi, którzy używają go intensywnie i kupują raz.",
-  k3h:"Dom i design",k3p:"Przedmioty do domu z historią, twórcą i powodem, by kosztować więcej.",
-  k_now:"W rozmowach",k_open:"Otwarta",
-  s4_e:"Dla sklepów",s4_h:"Towar z oficjalnego źródła.",s4_l:"Współpracujemy ze sklepami, które dobrze prezentują markę, stacjonarnie i online.",s4_b:"Zostań partnerem",
-  r1h:"Autoryzowany towar",r1p:"Każda sztuka od marki oficjalnym kanałem, z gwarancją ważną w Polsce.",
-  r2h:"Polskie dokumenty",r2p:"Faktury w PLN, polska dokumentacja i dostawca, do którego można zadzwonić.",
-  r3h:"Wsparcie startu",r3p:"Szkolenie personelu, materiały produktowe i wsparcie w punkcie sprzedaży po polsku.",
-  r4h:"Sieć, która się trzyma",r4p:"Zaopatrujemy wyłącznie autoryzowanych partnerów, więc marka, w którą inwestujesz, nie jest wyprzedawana przez nieautoryzowanych handlowców.",
-  s5_e:"Kto za tym stoi",s5_q:"„Przez lata pomagałem markom ustalić, którędy ich produkty wyciekają z sieci. Teraz sam tę sieć buduję.”",s5_r:"Założyciel, Katowice",
-  s5_p:"Zanim zajął się dystrybucją, Wojciech doradzał markom w zakresie kontroli dystrybucji w Europie Środkowo-Wschodniej: nieautoryzowana dystrybucja, import równoległy i szary rynek.",
-  s5_l:"Gudaja doradztwo →",
-  s6_e:"Kontakt",s6_h:"Porozmawiajmy o Polsce.",s6_l:"Opowiedz o swojej marce i o tym, gdzie dziś się sprzedaje. Odpowiadamy osobiście.",s6_m1:"Gudaja Distribution · Katowice"
+  skip:"Przejdź do treści",n1:"Dla marek",n2:"Dla sklepów",n3:"O firmie",n4:"Kontakt",
+  sub:"Marki premium, importowane i sprzedawane w Polsce.",l1:"Porozmawiajmy",l2:"Jak to działa",
+  years:"13 lat",years_s:"w europejskiej dystrybucji markowej.",
+  years_b:"Wojciech Gudaja prowadził dystrybucję w Europie Środkowo-Wschodniej od środka, a potem doradzał markom, jak utrzymać nad nią kontrolę. Gudaja Distribution łączy jedno i drugie w jednej firmie.",
+  f1:"międzynarodowych marek w kanale sprzedaży",f2b:"Obie strony",f2:"dystrybutor i ochrona marki",f3:"języki pracy",
+  b_h:"Od granicy do półki.",b_b:"Wysyłasz towar do jednej firmy w Polsce. Całą resztą zajmujemy się my i co miesiąc raportujemy.",
+  r1:"Import",r1s:"Cło i akcyza",r2:"Zgodność",r2s:"Polskie etykiety i GPSR",r3:"Magazyn",r3s:"Towar w Polsce",r4:"Sprzedaż",r4s:"Wybrane sklepy i online",r5:"Kontrola",r5s:"Ceny i marketplace pod obserwacją",
+  t1k:"Dla marek",t1h:"Jeden partner na Polskę.",t1b:"Import, sprzedaż i ochrona kanału w jednej umowie, z warunkami spisanymi przed pierwszym zamówieniem.",t1l:"Zacznij rozmowę",
+  t1a:"Analiza rynku",t1as:"przed umową",t1c:"Raport miesięczny",t1cs:"sell-in, sell-out, ceny",t1d:"Ceny rekomendowane",t1ds:"zgodnie z prawem UE",
+  t2k:"Dla sklepów",t2h:"Towar z oficjalnego źródła.",t2b:"Autoryzowany towar, polskie faktury i dokumenty oraz dostawca, który odbiera telefon.",t2l:"Zostań partnerem",
+  c_k:"Pierwsza kategoria",c_h:"Podróże i bezpieczeństwo psów.",c_b:"Sprzęt, który chroni psa w samochodzie, dla właścicieli gotowych za to zapłacić. Kolejne kategorie premium dołączą po kolei.",
+  q:"„Trzynaście lat prowadzenia dystrybucji od środka. Na tym opiera się ta praca.”",
+  k_h:"Wprowadź swoją markę do Polski.",k_loc:"Katowice, Polska",ft:"Gudaja doradztwo w kontroli dystrybucji"
 };
-const EN={};
-document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
-document.querySelectorAll('[data-ih]').forEach(e=>EN[e.dataset.ih]=e.innerHTML);
-function setLang(l){
-  const d=l==='pl'?PL:EN;
-  document.querySelectorAll('[data-i]').forEach(e=>{if(d[e.dataset.i]!=null)e.textContent=d[e.dataset.i]});
-  document.querySelectorAll('[data-ih]').forEach(e=>{if(d[e.dataset.ih]!=null)e.innerHTML=d[e.dataset.ih]});
-  document.documentElement.lang=l;
-  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
-  try{localStorage.setItem('gd_lang',l)}catch(e){}
-}
-document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+const EN={};document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
+let cur='en';const btn=document.getElementById('lang');
+function setLang(l){cur=l;const d=l==='pl'?PL:EN;document.querySelectorAll('[data-i]').forEach(e=>{if(d[e.dataset.i]!=null)e.textContent=d[e.dataset.i]});
+  document.documentElement.lang=l;btn.textContent=l==='pl'?'English':'Polski';btn.setAttribute('aria-label',l==='pl'?'Switch language to English':'Zmień język na polski');try{localStorage.setItem('gd_lang',l)}catch(e){}}
+btn.addEventListener('click',()=>setLang(cur==='pl'?'en':'pl'));
 try{const s=localStorage.getItem('gd_lang')||(((navigator.languages||[navigator.language])[0]||'').toLowerCase().startsWith('pl')?'pl':'en');if(s==='pl')setLang('pl')}catch(e){}
-
-// header background after scroll
-const hdr=document.getElementById('hdr');
-const onScroll=()=>hdr.classList.toggle('solid',scrollY>20);onScroll();addEventListener('scroll',onScroll,{passive:true});
-
-// reveal once
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.15,rootMargin:'0px 0px -5% 0px'});
-document.querySelectorAll('.rv').forEach((el,i)=>{el.style.transitionDelay=(el.closest('.hero')?i*90:0)+'ms';io.observe(el)});
-
-// process line + step highlight
-const steps=document.getElementById('steps');
-new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;steps.style.setProperty('--prog','100%');
-  steps.querySelectorAll('.step').forEach((s,i)=>setTimeout(()=>s.classList.add('on'),250+i*330));}),{threshold:.4}).observe(steps);
-
-// card glow follows pointer
-document.querySelectorAll('.card').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')}));
-
-// gentle tilt of the mark
-const mk=document.getElementById('mark');
-if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
-  addEventListener('pointermove',e=>{const x=e.clientX/innerWidth-.5,y=e.clientY/innerHeight-.5;mk.style.transform=`rotateY(${x*10}deg) rotateX(${-y*8}deg)`},{passive:true});
-}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.2});
+document.querySelectorAll('.rv,#route').forEach(el=>io.observe(el));
 </script>
 </body>
 </html>

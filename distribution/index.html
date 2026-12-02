@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GUDAJA Distribution · Premium brands for the Polish market</title>
+<meta name="description" content="GUDAJA Distribution is a multi-brand distributor bringing a small number of premium, exclusive brands to Poland. Import, compliance, selective retail and channel control under one contract.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GUDAJA Distribution · Premium brands for the Polish market">
+<meta property="og:description" content="A small portfolio of premium brands, placed in Poland through selected retailers, with no leakage into the grey market.">
+<meta property="og:image" content="https://gudaja.pl/distribution/og.jpg">
+<meta property="og:url" content="https://gudaja.pl/distribution/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://gudaja.pl/distribution/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"GUDAJA Distribution","url":"https://gudaja.pl/distribution/","logo":"https://gudaja.pl/distribution/mark.png","email":"wg@gudaja.pl","telephone":"+48728985426","areaServed":"PL","address":{"@type":"PostalAddress","addressLocality":"Katowice","addressCountry":"PL"}}
+</script>
+<style>
+:root{
+  --bg:#0B0D0F; --text:#EDEDEA; --muted:#8A939C; --hair:#232830; --acc:#D4213D;
+  --display:'Space Grotesk',system-ui,sans-serif;
+  --mono:'JetBrains Mono',ui-monospace,monospace;
+  --max:1280px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font-family:var(--display);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.08;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 6vw}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px}
+.mono{font-family:var(--mono);text-transform:uppercase;letter-spacing:.08em;font-size:12px;font-variant-numeric:tabular-nums}
+.muted{color:var(--muted)}
+.acc{color:var(--acc)}
+p{max-width:62ch}
+p + p{margin-top:1em}
+
+/* underline from the left */
+.ul{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .18s,color .18s;padding-bottom:2px}
+.ul:hover,.ul:focus-visible{background-size:100% 1px}
+
+/* topbar + nav */
+.topbar{border-bottom:1px solid var(--hair);color:var(--muted);font-size:11px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:10px;padding-bottom:10px;flex-wrap:wrap}
+nav{position:sticky;top:0;z-index:50;background:rgba(11,13,15,.92);border-bottom:1px solid var(--hair)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:68px;gap:24px}
+.brand{display:flex;align-items:center;gap:14px}
+.brand img{height:26px;width:auto;display:block}
+.brand span{font-size:11px;letter-spacing:.24em;color:var(--muted)}
+.links{display:flex;align-items:center;gap:26px}
+.links a{color:var(--muted);font-size:11px}
+.links a:hover{color:var(--text)}
+.lang{display:flex;border:1px solid var(--hair)}
+.lang button{background:none;border:0;color:var(--muted);font:inherit;font-family:var(--mono);font-size:11px;letter-spacing:.08em;padding:5px 9px;cursor:pointer}
+.lang button[aria-pressed="true"]{color:var(--acc)}
+@media(max-width:980px){.links .opt{display:none}}
+@media(max-width:560px){.brand span{display:none}.links{gap:16px}}
+
+/* sections */
+section{border-top:1px solid var(--hair);padding:160px 0}
+.idx{color:var(--acc);display:block;margin-bottom:28px}
+h1{font-weight:500;font-size:clamp(44px,7vw,92px);line-height:1.02;letter-spacing:-.02em}
+h2{font-weight:500;font-size:clamp(30px,3.6vw,48px);line-height:1.08;letter-spacing:-.02em;max-width:22ch}
+h3{font-weight:500;font-size:21px;line-height:1.25;letter-spacing:-.01em;margin-bottom:12px}
+.lede{font-size:19px;color:var(--muted);margin-top:28px}
+
+/* hero */
+.hero{border-top:0;padding:120px 0 150px;position:relative}
+.hero .cross{position:absolute;font-family:var(--mono);color:#3A414B;font-size:14px;line-height:1;transform:translate(-50%,-50%);pointer-events:none}
+.hero h1{grid-column:1/span 9}
+.hero .sub{grid-column:1/span 6;margin-top:40px;font-size:19px;color:var(--muted)}
+.hero .facts{grid-column:9/span 4;align-self:end;border-top:1px solid var(--hair);margin-top:40px}
+.facts div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;border-bottom:1px solid var(--hair)}
+.facts dt{color:var(--muted)}
+.facts dd{text-align:right}
+.ctas{grid-column:1/span 12;display:flex;gap:16px;flex-wrap:wrap;margin-top:56px}
+.btn{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;padding:16px 22px;border:1px solid var(--hair);display:inline-flex;gap:12px;transition:border-color .18s,color .18s,background .18s}
+.btn:hover{border-color:var(--text)}
+.btn.primary{background:var(--acc);border-color:var(--acc);color:#fff}
+.btn.primary:hover{background:#E8324A;border-color:#E8324A}
+@media(max-width:900px){.hero h1,.hero .sub,.hero .facts{grid-column:1/-1}}
+
+/* section heads */
+.head{grid-column:1/span 5}
+.body{grid-column:7/span 6}
+@media(max-width:900px){.head,.body{grid-column:1/-1}.body{margin-top:40px}}
+
+/* three-column ruled lists */
+.cols{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--hair);margin-top:96px}
+.cols > div{padding:32px 28px 8px 0;border-right:1px solid var(--hair)}
+.cols > div + div{padding-left:28px}
+.cols > div:last-child{border-right:0}
+.cols .n{display:block;color:var(--muted);margin-bottom:40px}
+.cols p{color:var(--muted);font-size:16px}
+.cols ul{list-style:none;margin-top:20px}
+.cols li{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;padding:9px 0;border-top:1px solid var(--hair);color:var(--text)}
+@media(max-width:900px){.cols{grid-template-columns:1fr}.cols > div,.cols > div + div{border-right:0;border-bottom:1px solid var(--hair);padding:28px 0}}
+
+/* figure */
+figure.fig{border:1px solid var(--hair);padding:24px;margin-top:96px}
+.fig .fh{display:flex;justify-content:space-between;gap:16px;font-size:10px;color:var(--muted);margin-bottom:24px;flex-wrap:wrap}
+.fig svg{width:100%;height:auto;display:block}
+.fig .scroll{overflow-x:auto}
+@media(max-width:700px){.fig svg{min-width:680px}}
+.fig svg text{font-family:var(--mono);font-size:10px;letter-spacing:.08em;fill:var(--muted)}
+.fig svg .t{fill:var(--text)}
+.fig svg .a{fill:var(--acc)}
+.fig figcaption{font-size:10px;color:var(--muted);margin-top:20px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* two-col terms table */
+.terms{border-top:1px solid var(--hair);margin-top:96px}
+.terms .row{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;padding:28px 0;border-bottom:1px solid var(--hair)}
+.terms .k{grid-column:1/span 3;color:var(--muted)}
+.terms .v{grid-column:4/span 4}
+.terms .w{grid-column:8/span 5;color:var(--muted);font-size:16px}
+.terms .hdr{padding:12px 0}
+.terms .hdr span{font-size:10px;color:var(--muted)}
+@media(max-width:900px){.terms .k,.terms .v,.terms .w{grid-column:1/-1}.terms .v{margin-top:8px}.terms .w{margin-top:8px}.terms .hdr{display:none}}
+
+/* portfolio slots */
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:96px}
+.slot{border:1px solid var(--hair);aspect-ratio:4/3;padding:20px;display:flex;flex-direction:column;justify-content:space-between}
+.slot .top{display:flex;justify-content:space-between;font-size:10px;color:var(--muted)}
+.slot .mid{font-size:11px;color:#4A525C;text-align:center}
+.slot .bot{font-size:10px;color:var(--muted)}
+@media(max-width:900px){.slots{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.slots{grid-template-columns:1fr}}
+
+/* process */
+.steps{margin-top:96px;border-top:1px solid var(--hair)}
+.step{display:grid;grid-template-columns:repeat(12,1fr);column-gap:24px;padding:36px 0;border-bottom:1px solid var(--hair)}
+.step .n{grid-column:1/span 1;color:var(--acc)}
+.step h3{grid-column:2/span 4;margin:0}
+.step p{grid-column:7/span 6;color:var(--muted);font-size:16px}
+@media(max-width:900px){.step .n{grid-column:1/span 2}.step h3{grid-column:3/-1}.step p{grid-column:3/-1;margin-top:12px}}
+
+/* contact */
+.contact .paths{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--hair);margin-top:96px}
+.contact .paths > div{padding:36px 36px 40px 0;border-right:1px solid var(--hair)}
+.contact .paths > div + div{padding-left:36px;border-right:0}
+.contact .paths p{color:var(--muted);font-size:16px;margin:12px 0 32px}
+.direct{margin-top:64px;border-top:1px solid var(--hair)}
+.direct a{display:flex;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--hair);transition:color .18s}
+.direct a:hover{color:var(--acc)}
+.direct a span:first-child{color:var(--muted)}
+@media(max-width:900px){.contact .paths{grid-template-columns:1fr}.contact .paths > div,.contact .paths > div + div{padding:32px 0;border-right:0;border-bottom:1px solid var(--hair)}}
+
+footer{border-top:1px solid var(--hair);padding:40px 0 56px;color:var(--muted);font-size:10px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;align-items:center}
+footer img{height:18px;opacity:.9}
+
+/* motion: once, opacity + translate */
+.rv{opacity:0;transform:translateY(10px);transition:opacity .22s ease-out,transform .22s ease-out}
+.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+:focus-visible{outline:1px solid var(--acc);outline-offset:3px}
+</style>
+</head>
+<body>
+
+<div class="topbar mono">
+  <div class="wrap">
+    <span data-i18n="tb_role">Multi-brand distribution · Poland</span>
+    <span>KATOWICE · 50.2649° N, 19.0238° E</span>
+    <span data-i18n="tb_issue">Issue N°01 · Compiled 2026-12</span>
+  </div>
+</div>
+
+<nav aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="GUDAJA Distribution, top of page">
+      <img src="mark.png" alt="GUDAJA" width="64" height="26">
+      <span class="mono">DISTRIBUTION</span>
+    </a>
+    <div class="links mono">
+      <a class="ul opt" href="#model" data-i18n="nav_1">Model</a>
+      <a class="ul opt" href="#brands" data-i18n="nav_2">For brands</a>
+      <a class="ul opt" href="#retail" data-i18n="nav_3">For retail</a>
+      <a class="ul opt" href="#portfolio" data-i18n="nav_4">Portfolio</a>
+      <a class="ul" href="#contact" data-i18n="nav_5">Contact</a>
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-lang="pl" aria-pressed="false">PL</button>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<main id="top">
+
+<!-- §00 HERO -->
+<section class="hero">
+  <span class="cross" style="left:6vw;top:56px">+</span>
+  <span class="cross" style="right:6vw;left:auto;top:56px;transform:translate(50%,-50%)">+</span>
+  <span class="cross" style="left:50%;bottom:40px;top:auto;transform:translate(-50%,50%)">+</span>
+  <div class="wrap grid">
+    <span class="mono idx" style="grid-column:1/-1" data-i18n="h_idx">§00 — Premium brands · Polish market</span>
+    <h1 class="rv" data-i18n-html="h_h1">Premium brands, placed in Poland <span class="acc">properly</span>.</h1>
+    <p class="sub rv" data-i18n="h_sub">GUDAJA Distribution imports and distributes a small number of premium, exclusive brands in Poland. One partner takes the brand from the border to the shelf: import, Polish compliance, selected retailers and a network closed to grey resale.</p>
+    <dl class="facts mono rv">
+      <div><dt data-i18n="f1k">Market</dt><dd data-i18n="f1v">Poland</dd></div>
+      <div><dt data-i18n="f2k">Role</dt><dd data-i18n="f2v">Importer · Distributor</dd></div>
+      <div><dt data-i18n="f3k">Rights</dt><dd data-i18n="f3v">Exclusive</dd></div>
+      <div><dt data-i18n="f4k">Channel</dt><dd data-i18n="f4v">Selective</dd></div>
+    </dl>
+    <div class="ctas rv">
+      <a class="btn primary" href="#contact" data-i18n="cta_1">Propose a brand →</a>
+      <a class="btn" href="#retail" data-i18n="cta_2">Stock our brands</a>
+    </div>
+  </div>
+</section>
+
+<!-- §01 MODEL -->
+<section id="model">
+  <div class="wrap">
+    <div class="grid">
+      <div class="head">
+        <span class="mono idx" data-i18n="m_idx">§01 — The model</span>
+        <h2 class="rv" data-i18n="m_h">One importer, one network, one set of rules.</h2>
+      </div>
+      <div class="body rv">
+        <p data-i18n="m_p1">A premium brand rarely fails in Poland for lack of demand. It fails when three importers sell the same product at three prices, when it turns up on a marketplace at a discount the brand never approved, and when the retailers who invested in it stop reordering.</p>
+        <p data-i18n="m_p2">We work the other way round. Each brand has one route into the country, through us. We choose who sells it, agree the positioning before launch and watch the market after it.</p>
+      </div>
+    </div>
+
+    <div class="cols rv">
+      <div>
+        <span class="mono n">01</span>
+        <h3 data-i18n="c1_h">Import and compliance</h3>
+        <p data-i18n="c1_p">The product arrives in Poland legally ready to sell, and the brand does not have to learn Polish regulations to get there.</p>
+        <ul>
+          <li data-i18n="c1_l1">Customs, excise where it applies</li>
+          <li data-i18n="c1_l2">Polish labelling and instructions</li>
+          <li data-i18n="c1_l3">EU product safety file (GPSR)</li>
+          <li data-i18n="c1_l4">Warehousing and fulfilment in PL</li>
+        </ul>
+      </div>
+      <div>
+        <span class="mono n">02</span>
+        <h3 data-i18n="c2_h">Selective sales</h3>
+        <p data-i18n="c2_p">We open accounts that fit the brand, not every account that asks. Fewer doors, each one trained and supplied properly.</p>
+        <ul>
+          <li data-i18n="c2_l1">Premium independent retail</li>
+          <li data-i18n="c2_l2">Selected chains and department stores</li>
+          <li data-i18n="c2_l3">Authorised online retailers</li>
+          <li data-i18n="c2_l4">Staff training and launch support</li>
+        </ul>
+      </div>
+      <div>
+        <span class="mono n">03</span>
+        <h3 data-i18n="c3_h">Channel control</h3>
+        <p data-i18n="c3_p">The part most distributors leave out. We track where the product appears and through whom, and act on leaks before they reach the brand's other markets.</p>
+        <ul>
+          <li data-i18n="c3_l1">Authorised reseller list, kept current</li>
+          <li data-i18n="c3_l2">Marketplace and online monitoring</li>
+          <li data-i18n="c3_l3">Account vetting before first order</li>
+          <li data-i18n="c3_l4">Monthly sell-in and sell-out report</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="fig rv" aria-labelledby="fig1cap">
+      <div class="fh mono"><span data-i18n="fig_h">FIG. 01 — Route to market</span><span data-i18n="fig_s">Schematic · GUDAJA Distribution</span></div>
+      <div class="scroll"><svg viewBox="0 0 1000 300" role="img" aria-label="Diagram: the brand ships to GUDAJA in Poland, which supplies selected retail, authorised online retailers and professional accounts. An unapproved route to grey-market resellers is blocked.">
+        <!-- hairlines -->
+        <g stroke="#2E343D" stroke-width="1" fill="none">
+          <line x1="150" y1="150" x2="440" y2="150"/>
+          <path d="M560 150 C 650 150, 680 70, 800 70"/>
+          <line x1="560" y1="150" x2="800" y2="150"/>
+          <path d="M560 150 C 650 150, 680 230, 800 230"/>
+        </g>
+        <path d="M500 175 L 500 260 L 640 260" stroke="#2E343D" stroke-dasharray="3 4" fill="none"/>
+        <g stroke="#D4213D" stroke-width="1.5"><line x1="560" y1="252" x2="576" y2="268"/><line x1="576" y1="252" x2="560" y2="268"/></g>
+        <!-- nodes -->
+        <rect x="40" y="128" width="110" height="44" fill="none" stroke="#3A414B"/>
+        <text x="95" y="155" text-anchor="middle" class="t" data-i18n="svg_brand">BRAND</text>
+        <text x="95" y="196" text-anchor="middle" data-i18n="svg_origin">ORIGIN · EU / NON-EU</text>
+        <rect x="440" y="125" width="120" height="50" fill="none" stroke="#D4213D"/>
+        <circle cx="500" cy="150" r="3" fill="#D4213D"/>
+        <text x="500" y="112" text-anchor="middle" class="a">GUDAJA · PL</text>
+        <text x="295" y="140" text-anchor="middle" data-i18n="svg_import">IMPORT · COMPLIANCE</text>
+        <circle cx="800" cy="70" r="3" fill="#EDEDEA"/><text x="815" y="74" class="t" data-i18n="svg_r1">SELECTED RETAIL</text>
+        <circle cx="800" cy="150" r="3" fill="#EDEDEA"/><text x="815" y="154" class="t" data-i18n="svg_r2">AUTHORISED ONLINE</text>
+        <circle cx="800" cy="230" r="3" fill="#EDEDEA"/><text x="815" y="234" class="t" data-i18n="svg_r3">PROFESSIONAL / B2B</text>
+        <text x="652" y="264" data-i18n="svg_grey">GREY RESALE · BLOCKED</text>
+        <text x="680" y="140" text-anchor="middle" data-i18n="svg_price">AUTHORISED NETWORK</text>
+      </svg></div>
+      <figcaption class="mono" id="fig1cap"><span data-i18n="fig_c">One entry point, three approved exits, no unapproved route.</span><span data-i18n="fig_n">Schematic · not to scale</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- §02 FOR BRANDS -->
+<section id="brands">
+  <div class="wrap">
+    <div class="grid">
+      <div class="head">
+        <span class="mono idx" data-i18n="b_idx">§02 — For brands</span>
+        <h2 class="rv" data-i18n="b_h">Exclusivity has to be earned on both sides.</h2>
+      </div>
+      <div class="body rv">
+        <p data-i18n="b_p1">We take on few brands, so each one gets real selling time rather than a line in a price list. In return we ask for exclusive rights in Poland and a selective distribution system: only authorised resellers, no sales to traders outside the network.</p>
+        <p data-i18n="b_p2">Before we sign, we tell you what we found: whether your product is already in Poland through other routes, at what price, and what it would take to bring that under control.</p>
+      </div>
+    </div>
+
+    <div class="terms rv">
+      <div class="row hdr mono"><span class="k" data-i18n="t_h1">Term</span><span class="v" data-i18n="t_h2">What we commit to</span><span class="w" data-i18n="t_h3">What we ask of the brand</span></div>
+      <div class="row"><span class="k mono" data-i18n="t1k">Territory</span><span class="v" data-i18n="t1v">Full coverage of Poland, on and offline.</span><span class="w" data-i18n="t1w">Exclusive distribution rights for Poland.</span></div>
+      <div class="row"><span class="k mono" data-i18n="t2k">Portfolio</span><span class="v" data-i18n="t2v">No directly competing brand in the same category.</span><span class="w" data-i18n="t2w">A brand position worth defending: premium, not promotional.</span></div>
+      <div class="row"><span class="k mono" data-i18n="t3k">Price</span><span class="v" data-i18n="t3v">Recommended retail prices shared with every account. Recommended, never imposed: EU competition law does not allow fixed resale prices.</span><span class="w" data-i18n="t3w">Consistent export pricing, so Poland is not undercut from neighbouring markets.</span></div>
+      <div class="row"><span class="k mono" data-i18n="t4k">Reporting</span><span class="v" data-i18n="t4v">Monthly sell-in, sell-out and market price observations by account.</span><span class="w" data-i18n="t4w">Access to brand assets, training material and product data.</span></div>
+      <div class="row"><span class="k mono" data-i18n="t5k">Exit</span><span class="v" data-i18n="t5v">Clear performance targets written into the contract.</span><span class="w" data-i18n="t5w">A fair notice period and stock buy-back terms if either side ends it.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- §03 FOR RETAIL -->
+<section id="retail">
+  <div class="wrap">
+    <div class="grid">
+      <div class="head">
+        <span class="mono idx" data-i18n="r_idx">§03 — For retailers</span>
+        <h2 class="rv" data-i18n="r_h">Stock a brand you will not find at every trader.</h2>
+      </div>
+      <div class="body rv">
+        <p data-i18n="r_p1">Our accounts are chosen. That is the point: a retailer who invests in shelf space, staff time and a launch should not see the same product turn up through unauthorised sellers a month later.</p>
+        <p data-i18n="r_p2">What you get from us: authorised stock from the official source, Polish documentation, invoices in PLN, launch material, staff training, and a distributor who acts when product reaches sellers outside the network.</p>
+      </div>
+    </div>
+
+    <div class="cols rv">
+      <div>
+        <span class="mono n">A</span>
+        <h3 data-i18n="ra_h">Authorised source</h3>
+        <p data-i18n="ra_p">Every unit comes from the brand through the official channel, with full traceability and warranty valid in Poland.</p>
+      </div>
+      <div>
+        <span class="mono n">B</span>
+        <h3 data-i18n="rb_h">A closed network</h3>
+        <p data-i18n="rb_p">Only authorised accounts are supplied, online included. When stock leaks to unauthorised sellers, we trace the source and act on it.</p>
+      </div>
+      <div>
+        <span class="mono n">C</span>
+        <h3 data-i18n="rc_h">What we look for</h3>
+        <p data-i18n="rc_p">A location or online store that matches the brand, staff who can sell it, and agreement not to resell to traders outside the authorised network.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- §04 PORTFOLIO -->
+<section id="portfolio">
+  <div class="wrap">
+    <div class="grid">
+      <div class="head">
+        <span class="mono idx" data-i18n="p_idx">§04 — Portfolio</span>
+        <h2 class="rv" data-i18n="p_h">Brands are announced when contracts are signed. Not before.</h2>
+      </div>
+      <div class="body rv">
+        <p data-i18n="p_p1">The portfolio is being built. Each position below is filled by one brand only, and no two positions compete with each other.</p>
+      </div>
+    </div>
+    <div class="slots rv">
+      <div class="slot mono"><div class="top"><span>POS. 01</span><span data-i18n="open">Open</span></div><div class="mid">AWAITING BRAND</div><div class="bot" data-i18n="cat">Category · TBA</div></div>
+      <div class="slot mono"><div class="top"><span>POS. 02</span><span data-i18n="open">Open</span></div><div class="mid">AWAITING BRAND</div><div class="bot" data-i18n="cat">Category · TBA</div></div>
+      <div class="slot mono"><div class="top"><span>POS. 03</span><span data-i18n="open">Open</span></div><div class="mid">AWAITING BRAND</div><div class="bot" data-i18n="cat">Category · TBA</div></div>
+      <div class="slot mono"><div class="top"><span>POS. 04</span><span data-i18n="open">Open</span></div><div class="mid">AWAITING BRAND</div><div class="bot" data-i18n="cat">Category · TBA</div></div>
+      <div class="slot mono"><div class="top"><span>POS. 05</span><span data-i18n="open">Open</span></div><div class="mid">AWAITING BRAND</div><div class="bot" data-i18n="cat">Category · TBA</div></div>
+      <div class="slot mono"><div class="top"><span>POS. 06</span><span data-i18n="open">Open</span></div><div class="mid">AWAITING BRAND</div><div class="bot" data-i18n="cat">Category · TBA</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- §05 PROCESS -->
+<section id="process">
+  <div class="wrap">
+    <div class="grid">
+      <div class="head">
+        <span class="mono idx" data-i18n="s_idx">§05 — From first call to first shelf</span>
+        <h2 class="rv" data-i18n="s_h">Five steps. The first two cost the brand nothing.</h2>
+      </div>
+    </div>
+    <div class="steps rv">
+      <div class="step"><span class="mono n">01</span><h3 data-i18n="s1h">Introduction and fit</h3><p data-i18n="s1p">A call to understand the brand, its positioning and its current European distribution. We say early if Poland is not the right market yet, or if we are not the right partner.</p></div>
+      <div class="step"><span class="mono n">02</span><h3 data-i18n="s2h">Market check</h3><p data-i18n="s2p">Where the product already appears in Poland, through which sellers and at what price. Who the realistic retail partners are. What price positioning the market will accept.</p></div>
+      <div class="step"><span class="mono n">03</span><h3 data-i18n="s3h">Terms</h3><p data-i18n="s3p">Exclusivity, selective distribution criteria, targets, reporting and exit terms, written down before the first order. No verbal arrangements.</p></div>
+      <div class="step"><span class="mono n">04</span><h3 data-i18n="s4h">Launch</h3><p data-i18n="s4p">Compliance and Polish labelling, first stock into our warehouse, first accounts opened and trained, launch material in Polish.</p></div>
+      <div class="step"><span class="mono n">05</span><h3 data-i18n="s5h">Operate and report</h3><p data-i18n="s5p">Replenishment, account development and monthly reporting. Unauthorised sellers and grey imports are raised with the brand, with evidence, as soon as we see them.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- §06 WHY -->
+<section id="why">
+  <div class="wrap grid">
+    <div class="head">
+      <span class="mono idx" data-i18n="w_idx">§06 — Why this distributor</span>
+      <h2 class="rv" data-i18n="w_h">Built by someone who spent years tracing where premium product leaks.</h2>
+    </div>
+    <div class="body rv">
+      <p data-i18n-html="w_p1">GUDAJA started as an advisory practice on <a class="ul acc" href="/">distribution control in Central and Eastern Europe</a>: finding where product leaves an authorised network, what is lawful under EU rules, and how to restore control.</p>
+      <p data-i18n="w_p2">GUDAJA Distribution applies that work from the inside. The controls a brand usually has to impose on a distributor from outside are part of how we operate from day one.</p>
+    </div>
+  </div>
+</section>
+
+<!-- §07 CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="grid">
+      <div class="head">
+        <span class="mono idx" data-i18n="k_idx">§07 — Contact</span>
+        <h2 class="rv" data-i18n="k_h">Two ways in.</h2>
+      </div>
+    </div>
+    <div class="paths rv">
+      <div>
+        <span class="mono muted" data-i18n="k1_l">For brands</span>
+        <h3 style="margin-top:16px" data-i18n="k1_h">Bring a brand to Poland</h3>
+        <p data-i18n="k1_p">Send the brand name, category, the markets you sell in today and your current situation in Poland, if any. We reply within five working days.</p>
+        <a class="btn primary" href="mailto:wg@gudaja.pl?subject=Brand%20proposal%3A%20Poland" data-i18n="k1_b">Propose a brand →</a>
+      </div>
+      <div>
+        <span class="mono muted" data-i18n="k2_l">For retailers</span>
+        <h3 style="margin-top:16px" data-i18n="k2_h">Become an account</h3>
+        <p data-i18n="k2_p">Tell us about your store or online shop, your location and the brands you already carry. We will tell you which of ours fit.</p>
+        <a class="btn" href="mailto:wg@gudaja.pl?subject=Retail%20partnership" data-i18n="k2_b">Apply as a retailer</a>
+      </div>
+    </div>
+    <div class="direct mono">
+      <a href="mailto:wg@gudaja.pl"><span>Email</span><span>WG@GUDAJA.PL</span></a>
+      <a href="tel:+48728985426"><span data-i18n="k_tel">Phone</span><span>+48 728 985 426</span></a>
+      <a href="https://www.linkedin.com/in/wojciechgudaja" target="_blank" rel="noopener"><span>LinkedIn</span><span>IN/WOJCIECHGUDAJA ↗</span></a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap mono">
+    <img src="mark.png" alt="GUDAJA" width="44" height="18">
+    <span data-i18n="ft_set">Set in Space Grotesk &amp; JetBrains Mono · Issue N°01</span>
+    <span>© 2026 GUDAJA · KATOWICE, PL</span>
+  </div>
+</footer>
+
+<script>
+const PL = {
+  tb_role:"Dystrybucja wielomarkowa · Polska",
+  tb_issue:"Wydanie N°01 · Stan na 2026-12",
+  nav_1:"Model", nav_2:"Dla marek", nav_3:"Dla sklepów", nav_4:"Portfolio", nav_5:"Kontakt",
+  h_idx:"§00 — Marki premium · Rynek polski",
+  h_h1:'Marki premium, wprowadzone do Polski <span class="acc">porządnie</span>.',
+  h_sub:"GUDAJA Distribution importuje i dystrybuuje w Polsce niewielką liczbę ekskluzywnych marek premium. Jeden partner prowadzi markę od granicy do półki: import, zgodność z polskimi przepisami, wybrani detaliści i sieć zamknięta dla szarego rynku.",
+  f1k:"Rynek", f1v:"Polska", f2k:"Rola", f2v:"Importer · Dystrybutor", f3k:"Prawa", f3v:"Wyłączne", f4k:"Kanał", f4v:"Selektywny",
+  cta_1:"Zaproponuj markę →", cta_2:"Sprzedawaj nasze marki",
+  m_idx:"§01 — Model",
+  m_h:"Jeden importer, jedna sieć, jedne zasady.",
+  m_p1:"Marka premium rzadko przegrywa w Polsce z braku popytu. Przegrywa, gdy trzech importerów sprzedaje ten sam produkt po trzech cenach, gdy pojawia się na marketplace z rabatem, którego marka nie zatwierdziła, i gdy sklepy, które w nią zainwestowały, przestają zamawiać.",
+  m_p2:"My robimy odwrotnie. Każda marka ma jedną drogę do kraju: przez nas. Wybieramy, kto ją sprzedaje, ustalamy pozycjonowanie przed startem i pilnujemy rynku po nim.",
+  c1_h:"Import i zgodność", c1_p:"Produkt trafia do Polski gotowy do legalnej sprzedaży, a marka nie musi uczyć się polskich przepisów.",
+  c1_l1:"Cło, akcyza tam, gdzie dotyczy", c1_l2:"Polskie etykiety i instrukcje", c1_l3:"Dokumentacja bezpieczeństwa UE (GPSR)", c1_l4:"Magazyn i fulfilment w PL",
+  c2_h:"Sprzedaż selektywna", c2_p:"Otwieramy konta pasujące do marki, a nie każde, które pyta. Mniej punktów, każdy przeszkolony i dobrze zaopatrzony.",
+  c2_l1:"Niezależny handel premium", c2_l2:"Wybrane sieci i domy towarowe", c2_l3:"Autoryzowane sklepy online", c2_l4:"Szkolenia i wsparcie startu",
+  c3_h:"Kontrola kanału", c3_p:"Część, którą większość dystrybutorów pomija. Śledzimy, gdzie i przez kogo pojawia się produkt, i reagujemy na wycieki, zanim dotrą na inne rynki marki.",
+  c3_l1:"Aktualna lista autoryzowanych sprzedawców", c3_l2:"Monitoring marketplace i online", c3_l3:"Weryfikacja konta przed pierwszym zamówieniem", c3_l4:"Miesięczny raport sell-in i sell-out",
+  fig_h:"FIG. 01 — Droga na rynek", fig_s:"Schemat · GUDAJA Distribution",
+  svg_brand:"MARKA", svg_origin:"POCHODZENIE · UE / SPOZA UE", svg_import:"IMPORT · ZGODNOŚĆ",
+  svg_r1:"WYBRANY DETAL", svg_r2:"AUTORYZOWANE ONLINE", svg_r3:"PROFESJONALNY / B2B", svg_grey:"SZARY RYNEK · ZABLOKOWANY", svg_price:"SIEĆ AUTORYZOWANA",
+  fig_c:"Jedno wejście, trzy zatwierdzone wyjścia, żadnej nieuprawnionej drogi.", fig_n:"Schemat · nie w skali",
+  b_idx:"§02 — Dla marek", b_h:"Wyłączność trzeba zdobyć z obu stron.",
+  b_p1:"Bierzemy niewiele marek, więc każda dostaje realny czas sprzedaży, a nie linijkę w cenniku. W zamian prosimy o wyłączne prawa na Polskę i system dystrybucji selektywnej: tylko autoryzowani sprzedawcy, bez sprzedaży handlowcom spoza sieci.",
+  b_p2:"Zanim podpiszemy, mówimy, co znaleźliśmy: czy produkt już jest w Polsce innymi drogami, po jakiej cenie i co trzeba zrobić, żeby to opanować.",
+  t_h1:"Warunek", t_h2:"Do czego się zobowiązujemy", t_h3:"Czego oczekujemy od marki",
+  t1k:"Terytorium", t1v:"Pełne pokrycie Polski, offline i online.", t1w:"Wyłączne prawa dystrybucji na Polskę.",
+  t2k:"Portfolio", t2v:"Żadnej bezpośrednio konkurencyjnej marki w tej samej kategorii.", t2w:"Pozycja warta obrony: premium, nie promocyjna.",
+  t3k:"Cena", t3v:"Rekomendowane ceny detaliczne przekazywane każdemu kontu. Rekomendowane, nigdy narzucane: prawo konkurencji UE nie pozwala ustalać cen odsprzedaży.", t3w:"Spójne ceny eksportowe, żeby Polska nie była podcinana z rynków sąsiednich.",
+  t4k:"Raportowanie", t4v:"Miesięcznie sell-in, sell-out i obserwacje cen rynkowych per konto.", t4w:"Dostęp do materiałów marki, szkoleń i danych produktowych.",
+  t5k:"Wyjście", t5v:"Jasne cele sprzedażowe zapisane w umowie.", t5w:"Uczciwy okres wypowiedzenia i warunki odkupu zapasu przy zakończeniu współpracy.",
+  r_idx:"§03 — Dla sklepów", r_h:"Sprzedawaj markę, której nie ma u każdego handlowca.",
+  r_p1:"Nasze konta są wybierane. O to chodzi: sklep, który inwestuje półkę, czas personelu i start, nie powinien miesiąc później widzieć tego samego produktu u nieautoryzowanych sprzedawców.",
+  r_p2:"Co dostajesz: autoryzowany towar z oficjalnego źródła, polską dokumentację, faktury w PLN, materiały startowe, szkolenie personelu i dystrybutora, który reaguje, gdy towar trafia do sprzedawców spoza sieci.",
+  ra_h:"Autoryzowane źródło", ra_p:"Każda sztuka pochodzi od marki oficjalnym kanałem, z pełną identyfikowalnością i gwarancją ważną w Polsce.",
+  rb_h:"Zamknięta sieć", rb_p:"Zaopatrujemy tylko autoryzowane konta, także online. Gdy towar wycieka do nieautoryzowanych sprzedawców, ustalamy źródło i reagujemy.",
+  rc_h:"Czego szukamy", rc_p:"Lokalizacji lub sklepu online pasującego do marki, personelu, który umie ją sprzedać, oraz zgody na nieodsprzedawanie towaru handlowcom spoza autoryzowanej sieci.",
+  p_idx:"§04 — Portfolio", p_h:"Marki ogłaszamy po podpisaniu umowy. Nie wcześniej.",
+  p_p1:"Portfolio jest w budowie. Każdą pozycję zajmuje jedna marka, a żadne dwie pozycje ze sobą nie konkurują.",
+  open:"Wolna", cat:"Kategoria · wkrótce",
+  s_idx:"§05 — Od pierwszej rozmowy do półki", s_h:"Pięć kroków. Dwa pierwsze nic marki nie kosztują.",
+  s1h:"Rozmowa i dopasowanie", s1p:"Rozmowa o marce, jej pozycjonowaniu i obecnej dystrybucji w Europie. Mówimy wcześnie, jeśli Polska nie jest jeszcze właściwym rynkiem albo my nie jesteśmy właściwym partnerem.",
+  s2h:"Sprawdzenie rynku", s2p:"Gdzie produkt już pojawia się w Polsce, przez jakich sprzedawców i po jakiej cenie. Kim są realni partnerzy detaliczni. Jakie pozycjonowanie cenowe rynek przyjmie.",
+  s3h:"Warunki", s3p:"Wyłączność, kryteria dystrybucji selektywnej, cele, raportowanie i warunki wyjścia, spisane przed pierwszym zamówieniem. Bez ustaleń ustnych.",
+  s4h:"Start", s4p:"Zgodność i polskie etykiety, pierwszy towar w naszym magazynie, pierwsze konta otwarte i przeszkolone, materiały startowe po polsku.",
+  s5h:"Prowadzenie i raporty", s5p:"Uzupełnienia, rozwój kont i miesięczne raporty. Nieautoryzowanych sprzedawców i szary import zgłaszamy marce z dowodami, gdy tylko je zobaczymy.",
+  w_idx:"§06 — Dlaczego ten dystrybutor", w_h:"Zbudowany przez kogoś, kto latami tropił, którędy wycieka towar premium.",
+  w_p1:'GUDAJA zaczęła jako doradztwo w zakresie <a class="ul acc" href="/">kontroli dystrybucji w Europie Środkowo-Wschodniej</a>: gdzie produkt opuszcza autoryzowaną sieć, co jest zgodne z prawem UE i jak odzyskać kontrolę.',
+  w_p2:"GUDAJA Distribution stosuje tę wiedzę od środka. Kontrole, które marka zwykle musi narzucać dystrybutorowi z zewnątrz, są u nas częścią działania od pierwszego dnia.",
+  k_idx:"§07 — Kontakt", k_h:"Dwie drogi.",
+  k1_l:"Dla marek", k1_h:"Wprowadź markę do Polski", k1_p:"Podaj nazwę marki, kategorię, rynki, na których sprzedajesz, i obecną sytuację w Polsce, jeśli jakaś jest. Odpowiadamy w ciągu pięciu dni roboczych.", k1_b:"Zaproponuj markę →",
+  k2_l:"Dla sklepów", k2_h:"Zostań naszym kontem", k2_p:"Opisz swój sklep lub sklep online, lokalizację i marki, które już prowadzisz. Powiemy, które z naszych pasują.", k2_b:"Zgłoś sklep",
+  k_tel:"Telefon",
+  ft_set:"Złożono krojami Space Grotesk i JetBrains Mono · Wydanie N°01"
+};
+const EN = {};
+document.querySelectorAll('[data-i18n]').forEach(el=>EN[el.dataset.i18n]=el.textContent);
+document.querySelectorAll('[data-i18n-html]').forEach(el=>EN[el.dataset.i18nHtml]=el.innerHTML);
+function setLang(l){
+  const d = l==='pl'?PL:EN;
+  document.querySelectorAll('[data-i18n]').forEach(el=>{const v=d[el.dataset.i18n]; if(v!=null) el.textContent=v;});
+  document.querySelectorAll('[data-i18n-html]').forEach(el=>{const v=d[el.dataset.i18nHtml]; if(v!=null) el.innerHTML=v;});
+  document.documentElement.lang=l;
+  document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===l));
+  try{localStorage.setItem('gd_lang',l)}catch(e){}
+}
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>setLang(b.dataset.lang)));
+let start='en';
+try{start=localStorage.getItem('gd_lang')||((navigator.language||'').toLowerCase().startsWith('pl')?'pl':'en')}catch(e){}
+if(start==='pl') setLang('pl');
+
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>

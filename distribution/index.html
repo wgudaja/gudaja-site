@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gudaja Distribution · Premium brands in Poland</title>
-<meta name="description" content="Gudaja Distribution imports and sells premium brands in Poland. Founded by Wojciech Gudaja after 13 years inside European branded wholesale.">
+<title>Gudaja Distribution · Sales, marketing and logistics for premium brands in Poland</title>
+<meta name="description" content="Gudaja Distribution imports, markets and sells premium brands in Poland through specialist shops, online marketplaces and professional buyers. Katowice, Poland.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Gudaja Distribution">
-<meta property="og:description" content="Premium brands, imported and sold in Poland.">
+<meta property="og:description" content="Sales, marketing and logistics for premium brands in Poland.">
 <meta property="og:image" content="https://gudaja.pl/distribution/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f5f5f4">
@@ -26,104 +26,135 @@ img{display:block;max-width:100%;height:auto}
 .skip{position:fixed;left:12px;top:-60px;z-index:99;background:var(--ink);color:#fff;padding:8px 14px;border-radius:8px;font-size:14px}
 .skip:focus{top:10px}
 :focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:4px}
+.w{max-width:1080px;margin:0 auto}
 
 /* nav */
-.nav{position:sticky;top:0;z-index:50;height:48px;background:rgba(245,245,244,.8);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
-.nav .in{max-width:1024px;margin:0 auto;height:100%;padding:0 22px;display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:-.01em}
-.nav img{height:15px;width:auto}
-.nav ul{display:flex;gap:34px;list-style:none;color:rgba(29,29,31,.8)}
+.nav{position:sticky;top:0;z-index:50;height:52px;background:rgba(245,245,244,.82);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid rgba(0,0,0,.06)}
+.nav .in{max-width:1080px;margin:0 auto;height:100%;padding:0 22px;display:flex;align-items:center;justify-content:space-between;gap:20px;font-size:13px;letter-spacing:-.01em}
+.nav .logo{display:flex;align-items:center;gap:10px;font-weight:600;font-size:14px}
+.nav .logo img{height:16px;width:auto}
+.nav ul{display:flex;gap:28px;list-style:none;color:rgba(29,29,31,.8)}
 .nav ul a:hover,.nav .lang:hover{color:var(--ink)}
-.nav .lang{background:none;border:0;font:inherit;color:rgba(29,29,31,.8);cursor:pointer;padding:12px 0 12px 12px}
-@media(max-width:700px){.nav ul{display:none}}
+.nav .r{display:flex;align-items:center;gap:16px}
+.nav .lang{background:none;border:0;font:inherit;color:rgba(29,29,31,.8);cursor:pointer;padding:12px 0}
+.nav .cta{background:var(--ink);color:#fff;padding:7px 14px;border-radius:980px;font-size:13px}
+.nav .cta:hover{background:#000}
+@media(max-width:860px){.nav ul{display:none}}
 
 /* type */
 .center{text-align:center}
-h1{font-size:clamp(44px,6.4vw,80px);font-weight:600;letter-spacing:-.015em;line-height:1.05}
-.sub{font-size:clamp(21px,2.2vw,28px);font-weight:400;letter-spacing:.004em;line-height:1.2;margin-top:10px}
-h2{font-size:clamp(36px,4.6vw,56px);font-weight:600;letter-spacing:-.005em;line-height:1.07}
-.body{font-size:clamp(17px,1.5vw,21px);line-height:1.4;color:var(--grey);max-width:640px;margin:18px auto 0;letter-spacing:.011em}
-.links{display:flex;gap:30px;justify-content:center;align-items:center;margin-top:22px;font-size:clamp(17px,1.4vw,19px)}
-.links a{color:var(--red)}
-.links a:hover{text-decoration:underline;text-underline-offset:3px}
-.links a::after{content:" ›";}
-.btn{display:inline-block;background:var(--red);color:#fff!important;padding:11px 22px;border-radius:980px;font-size:17px}
-.btn::after{content:""!important}
-.btn:hover{background:#a50d26;text-decoration:none!important}
+h1{font-size:clamp(40px,5.6vw,72px);font-weight:600;letter-spacing:-.02em;line-height:1.05}
+h2{font-size:clamp(34px,4.2vw,52px);font-weight:600;letter-spacing:-.01em;line-height:1.08}
+h3{font-size:21px;font-weight:600;letter-spacing:-.01em;line-height:1.25}
+.lead{font-size:clamp(19px,1.8vw,24px);line-height:1.35;color:var(--grey);max-width:720px;margin:18px auto 0;letter-spacing:.004em}
+.k{font-size:clamp(17px,1.4vw,19px);font-weight:600;color:var(--red);margin-bottom:8px}
+.actions{display:flex;gap:14px;justify-content:center;align-items:center;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;padding:12px 24px;border-radius:980px;font-size:17px;transition:background .2s,color .2s,border-color .2s}
+.btn-red{background:var(--red);color:#fff}.btn-red:hover{background:#a50d26}
+.btn-line{border:1px solid var(--ink);color:var(--ink);background:transparent}.btn-line:hover{background:var(--ink);color:#fff}
+.more{color:var(--red);font-size:17px}.more::after{content:" ›"}.more:hover{text-decoration:underline;text-underline-offset:3px}
+
+section{padding:120px 22px}
+.white{background:var(--white)}
+.dark{background:var(--black);color:#f5f5f7}.dark .lead{color:#a1a1a6}
 
 /* hero */
-.hero{padding:72px 22px 0}
-.hero figure{max-width:1440px;margin:56px auto 0;padding:0 22px}
-.hero figure img{width:100%;border-radius:28px;aspect-ratio:2400/1179;object-fit:cover}
-@media(max-width:700px){.hero figure{padding:0}.hero figure img{border-radius:20px;aspect-ratio:4/3.4;object-position:50% 20%}}
-
-/* sections */
-section{padding:120px 22px}
-.dark{background:var(--black);color:#f5f5f7}
-.dark .body{color:#a1a1a6}
-.big{font-size:clamp(84px,15vw,200px);font-weight:600;letter-spacing:-.04em;line-height:.9;background:linear-gradient(180deg,#fff 30%,#8a8a8f);-webkit-background-clip:text;background-clip:text;color:transparent}
-.big + p{font-size:clamp(24px,2.6vw,34px);font-weight:600;margin-top:12px}
-.facts{display:grid;grid-template-columns:repeat(3,1fr);max-width:980px;margin:84px auto 0;border-top:1px solid #333}
-.facts div{padding:28px 20px 0;text-align:center}
-.facts b{display:block;font-size:clamp(32px,3.4vw,44px);font-weight:600;letter-spacing:-.02em}
-.facts span{display:block;color:#a1a1a6;font-size:15px;margin-top:6px;letter-spacing:0}
-@media(max-width:700px){.facts{grid-template-columns:1fr}.facts div{padding:24px 0;border-bottom:1px solid #222}}
-
-/* route */
-.route{max-width:980px;margin:72px auto 0;position:relative}
+.hero{padding:96px 22px 0}
+.panel{max-width:1396px;margin:72px auto 0;background:var(--black);border-radius:28px;color:#f5f5f7;padding:72px 48px 64px;position:relative;overflow:hidden}
+.panel .mark{position:absolute;right:-40px;bottom:-56px;width:min(46%,560px);opacity:.14}
+.route{max-width:1000px;margin:0 auto;position:relative}
 .route ol{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);position:relative}
-.route ol::before{content:"";position:absolute;left:10%;right:10%;top:7px;height:2px;background:var(--line)}
-.route ol::after{content:"";position:absolute;left:10%;top:7px;height:2px;width:0;background:var(--red);transition:width 1.6s cubic-bezier(.3,.7,.2,1)}
+.route ol::before{content:"";position:absolute;left:10%;right:10%;top:9px;height:2px;background:#3a3a3c}
+.route ol::after{content:"";position:absolute;left:10%;top:9px;height:2px;width:0;background:var(--red);transition:width 1.8s cubic-bezier(.3,.7,.2,1) .2s}
 .route.in ol::after{width:80%}
-.route li{text-align:center;position:relative;padding-top:34px}
-.route li::before{content:"";position:absolute;left:50%;top:0;width:16px;height:16px;margin-left:-8px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:border-color .4s,background .4s}
+.route li{text-align:center;position:relative;padding-top:40px}
+.route li::before{content:"";position:absolute;left:50%;top:0;width:20px;height:20px;margin-left:-10px;border-radius:50%;background:#000;border:2px solid #3a3a3c;transition:border-color .4s,background .4s}
 .route.in li::before{border-color:var(--red);background:var(--red)}
-.route.in li:nth-child(1)::before{transition-delay:.1s}.route.in li:nth-child(2)::before{transition-delay:.45s}.route.in li:nth-child(3)::before{transition-delay:.8s}.route.in li:nth-child(4)::before{transition-delay:1.15s}.route.in li:nth-child(5)::before{transition-delay:1.5s}
-.route b{display:block;font-size:19px;font-weight:600}
-.route span{display:block;color:var(--grey);font-size:14px;margin-top:4px;letter-spacing:0;padding:0 6px}
-@media(max-width:700px){.route ol{grid-template-columns:1fr;gap:26px;text-align:left}.route ol::before,.route ol::after{left:7px;right:auto;top:8px;bottom:8px;width:2px;height:auto}.route.in ol::after{width:2px;height:calc(100% - 16px)}.route li{text-align:left;padding:0 0 0 40px}.route li::before{left:0;margin:0}.route span{padding:0}}
+.route.in li:nth-child(2)::before{transition-delay:.55s}.route.in li:nth-child(3)::before{transition-delay:.95s}.route.in li:nth-child(4)::before{transition-delay:1.35s}.route.in li:nth-child(5)::before{transition-delay:1.75s}
+.route b{display:block;font-size:clamp(17px,1.6vw,21px);font-weight:600}
+.route span{display:block;color:#a1a1a6;font-size:14px;margin-top:6px;letter-spacing:0;padding:0 8px}
+.panel .cap{text-align:center;color:#a1a1a6;font-size:15px;margin-top:56px;position:relative}
+@media(max-width:760px){.panel{padding:48px 24px;border-radius:20px}.route ol{grid-template-columns:1fr;gap:28px}.route ol::before,.route ol::after{left:9px;right:auto;top:10px;bottom:10px;width:2px;height:auto}.route.in ol::after{width:2px;height:calc(100% - 20px)}.route li{text-align:left;padding:0 0 0 44px}.route li::before{left:0;margin:0}.route span{padding:0}.panel .cap{text-align:left}}
 
-/* tiles */
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px;max-width:1464px;margin:0 auto}
-.tile{border-radius:28px;min-height:640px;padding:64px 40px;text-align:center;display:flex;flex-direction:column;align-items:center;overflow:hidden;position:relative}
-.tile .k{font-size:clamp(17px,1.5vw,21px);font-weight:600;color:var(--grey)}
-.tile h2{margin-top:8px;font-size:clamp(32px,3.6vw,48px)}
-.tile .body{font-size:clamp(17px,1.3vw,19px)}
-.t1{background:var(--white)}
-.t2{background:var(--black);color:#f5f5f7}.t2 .k,.t2 .body{color:#a1a1a6}
-.tile .art{margin-top:auto;width:100%;display:flex;justify-content:center;padding-top:48px}
-.list{list-style:none;width:min(100%,460px);text-align:left;margin-top:auto;padding-top:40px}
-.list li{padding:15px 0;border-top:1px solid var(--line);font-size:17px;display:flex;justify-content:space-between;align-items:baseline;gap:16px}.list li b{white-space:nowrap}.list li span{text-align:right}
-.list li span{color:var(--grey)}
-.t2 .list li{border-color:#2a2a2c}
-.t2 .list li span{color:#86868b}
-@media(max-width:860px){.tiles{grid-template-columns:1fr}.tile{min-height:0;padding:56px 24px}}
+/* facts */
+.facts{display:grid;grid-template-columns:repeat(4,1fr);gap:0;max-width:1080px;margin:0 auto;padding:72px 22px 0}
+.facts div{padding:0 20px;text-align:center;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;white-space:nowrap;font-size:clamp(26px,2.8vw,38px);font-weight:600;letter-spacing:-.02em}
+.facts span{display:block;color:var(--grey);font-size:15px;margin-top:4px;letter-spacing:0}
+@media(max-width:760px){.facts{grid-template-columns:1fr 1fr;row-gap:32px}.facts div:nth-child(3){border-left:0}}
 
-/* category */
-.cat{background:var(--white)}
-.cat .k{font-size:clamp(17px,1.5vw,21px);font-weight:600;color:var(--red)}
+/* capability grid */
+.grid4{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;max-width:1080px;margin:64px auto 0}
+.cap-card{background:var(--white);border-radius:24px;padding:40px;display:flex;flex-direction:column;gap:14px}
+.dark .cap-card{background:#141416}
+.cap-card h3{font-size:26px}
+.cap-card p{color:var(--grey)}
+.dark .cap-card p{color:#a1a1a6}
+.cap-card ul{list-style:none;margin-top:8px;border-top:1px solid var(--line)}
+.dark .cap-card ul{border-color:#2a2a2c}
+.cap-card li{padding:12px 0;border-bottom:1px solid var(--line);font-size:16px}
+.dark .cap-card li{border-color:#2a2a2c}
+@media(max-width:760px){.grid4{grid-template-columns:1fr}.cap-card{padding:28px}}
 
-/* quote */
-.quote blockquote{font-size:clamp(26px,3vw,40px);font-weight:600;line-height:1.2;max-width:900px;margin:0 auto;letter-spacing:-.01em}
-.quote cite{display:block;font-style:normal;color:var(--grey);margin-top:22px;font-size:17px}
+/* channels */
+.channels{max-width:1080px;margin:64px auto 0;border-top:1px solid var(--line)}
+.ch{display:grid;grid-template-columns:5fr 7fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.ch h3{font-size:clamp(21px,2vw,26px)}
+.ch p{color:var(--grey)}
+@media(max-width:760px){.ch{grid-template-columns:1fr;gap:6px}}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:1080px;margin:64px auto 0;counter-reset:s}
+.step{background:var(--bg);border-radius:20px;padding:28px}
+.step::before{counter-increment:s;content:counter(s);display:flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;font-size:15px;font-weight:600;margin-bottom:22px}
+.step p{color:var(--grey);margin-top:8px;font-size:16px}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* portfolio */
+.port{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;max-width:1080px;margin:64px auto 0}
+.pc{border-radius:24px;padding:36px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;background:var(--white);border:1px solid var(--line)}
+.pc.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.pc .st{font-size:14px;font-weight:600;color:var(--grey)}
+.pc.on .st{color:#ff4d63}
+.pc h3{font-size:26px;margin-top:40px}
+.pc p{color:var(--grey);margin-top:8px;font-size:16px}
+.pc.on p{color:#a1a1a6}
+@media(max-width:860px){.port{grid-template-columns:1fr}.pc{min-height:0}}
+
+/* founder */
+.founder{display:grid;grid-template-columns:6fr 5fr;gap:56px;align-items:center;max-width:1180px;margin:0 auto}
+.founder img{border-radius:24px;width:100%;aspect-ratio:4/4.4;object-fit:cover;object-position:50% 24%}
+.founder .txt{display:grid;gap:18px}
+.founder blockquote{font-size:clamp(24px,2.4vw,32px);font-weight:600;line-height:1.22;letter-spacing:-.01em}
+.founder .who{color:var(--grey)}
+.founder .who b{color:var(--ink)}
+.founder p.b{color:var(--grey)}
+@media(max-width:860px){.founder{grid-template-columns:1fr;gap:32px}}
+
+/* forms */
+.forms{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:1180px;margin:64px auto 0}
+.form{background:var(--white);border-radius:24px;padding:40px;display:grid;gap:16px;align-content:start}
+.form h3{font-size:28px}
+.form .note{color:var(--grey);font-size:16px;margin-top:-6px}
+.field{display:grid;gap:6px}
+.field label{font-size:14px;font-weight:500}
+.field input,.field textarea,.field select{font:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:#fbfbfb;color:var(--ink);width:100%}
+.field textarea{min-height:110px;resize:vertical}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--ink);background:#fff}
+.form button{justify-self:start;border:0;cursor:pointer;font:inherit}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:860px){.forms{grid-template-columns:1fr}.form{padding:28px}.two{grid-template-columns:1fr}}
 
 /* contact */
-.contact{padding-top:40px}
-.contact .mail{display:inline-block;font-size:clamp(34px,5.6vw,72px);font-weight:600;letter-spacing:-.02em;margin-top:26px;border-bottom:3px solid transparent;transition:border-color .25s}
-.contact .mail:hover{border-color:var(--red)}
-.contact .meta{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;margin-top:26px;color:var(--grey)}
-.contact .meta a:hover{color:var(--ink)}
-
-footer{border-top:1px solid var(--line);margin:0 auto;max-width:980px;padding:18px 22px 40px;font-size:12px;color:var(--grey);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;letter-spacing:-.01em}
+.contact-line{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:center;margin-top:40px;font-size:19px}
+.contact-line a:hover{color:var(--red)}
+footer{border-top:1px solid var(--line);margin:0 auto;max-width:1080px;padding:18px 22px 40px;font-size:12px;color:var(--grey);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 footer a:hover{color:var(--ink);text-decoration:underline}
 
-/* motion: fade up once; scroll-linked scale on the portrait where supported */
 .js .rv{opacity:0;transform:translateY(24px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
 .js .rv.in{opacity:1;transform:none}
-@supports (animation-timeline: view()){
-  .hero figure img{animation:settle linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
-  @keyframes settle{from{transform:scale(.92);filter:grayscale(1) brightness(.85)}to{transform:scale(1);filter:grayscale(1) brightness(1)}}
-}
-@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.hero figure img{animation:none!important}.route ol::after,.route li::before{transition:none!important}html{scroll-behavior:auto}}
+@media (prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none;transition:none}.route ol::after,.route li::before{transition:none!important}html{scroll-behavior:auto}}
 </style>
 <script>document.documentElement.classList.add('js')</script>
 </head>
@@ -132,115 +163,210 @@ footer a:hover{color:var(--ink);text-decoration:underline}
 
 <nav class="nav" aria-label="Main">
   <div class="in">
-    <a href="#top" aria-label="Gudaja Distribution"><img src="gd-ink.png" alt="" width="37" height="15"></a>
+    <a class="logo" href="#top"><img src="gd-ink.png" alt="" width="39" height="16"><span translate="no">Gudaja Distribution</span></a>
     <ul>
-      <li><a href="#brands" data-i="n1">For brands</a></li>
-      <li><a href="#retail" data-i="n2">For retailers</a></li>
-      <li><a href="#about" data-i="n3">About</a></li>
-      <li><a href="#contact" data-i="n4">Contact</a></li>
+      <li><a href="#services" data-i="n1">Services</a></li>
+      <li><a href="#channels" data-i="n2">Channels</a></li>
+      <li><a href="#portfolio" data-i="n3">Portfolio</a></li>
+      <li><a href="#resellers" data-i="n4">Resellers</a></li>
+      <li><a href="#about" data-i="n5">About</a></li>
     </ul>
-    <button class="lang" type="button" id="lang" aria-label="Zmień język na polski">Polski</button>
+    <div class="r">
+      <button class="lang" type="button" id="lang" aria-label="Zmień język na polski">Polski</button>
+      <a class="cta" href="#apply" data-i="n6">Contact</a>
+    </div>
   </div>
 </nav>
 
 <main id="main">
   <section class="hero center" id="top" aria-labelledby="h1">
-    <h1 id="h1" class="rv" translate="no">Gudaja Distribution</h1>
-    <p class="sub rv" data-i="sub">Premium brands, imported and sold in Poland.</p>
-    <div class="links rv"><a class="btn" href="#contact" data-i="l1">Talk to us</a><a href="#brands" data-i="l2">How it works</a></div>
-    <figure class="rv"><img src="portrait-wide.jpg" srcset="portrait-wide-1200.jpg 1200w, portrait-wide.jpg 2400w" sizes="(min-width:1440px) 1396px, 100vw" alt="Wojciech Gudaja, founder of Gudaja Distribution" width="2400" height="1179" fetchpriority="high"></figure>
-  </section>
-
-  <section class="dark center" id="about" aria-labelledby="a-h">
-    <p class="big rv" id="a-h" data-i="years">13 years</p>
-    <p class="rv" data-i="years_s">inside European branded wholesale.</p>
-    <p class="body rv" data-i="years_b">Wojciech Gudaja ran distribution in Central and Eastern Europe from the inside, then advised brands on keeping control of it. Gudaja Distribution puts both into one company.</p>
+    <p class="k rv" data-i="h_k">Distribution for premium brands in Poland</p>
+    <h1 id="h1" class="rv" data-i="h1">Your brand, sold properly in Poland.</h1>
+    <p class="lead rv" data-i="h_lead">We import, market and sell premium brands through Polish specialist shops, online marketplaces and professional buyers. You ship to one company. We do the rest.</p>
+    <div class="actions rv">
+      <a class="btn btn-red" href="#apply" data-i="h_b1">Partner with us</a>
+      <a class="btn btn-line" href="#resellers" data-i="h_b2">Become a reseller</a>
+    </div>
+    <div class="panel rv">
+      <img class="mark" src="gd-mark.png" alt="" width="502" height="206" aria-hidden="true">
+      <div class="route" id="route">
+        <ol>
+          <li><b data-i="r1">Import</b><span data-i="r1s">Customs, excise, VAT</span></li>
+          <li><b data-i="r2">Compliance</b><span data-i="r2s">Polish labels, manuals, GPSR</span></li>
+          <li><b data-i="r3">Stock</b><span data-i="r3s">Held and shipped in Poland</span></li>
+          <li><b data-i="r4">Sales</b><span data-i="r4s">Shops, marketplaces, B2B</span></li>
+          <li><b data-i="r5">Service</b><span data-i="r5s">Warranty, returns, parts</span></li>
+        </ol>
+      </div>
+      <p class="cap" data-i="r_cap">One Polish partner for every step after your warehouse.</p>
+    </div>
     <div class="facts rv">
-      <div><b>60+</b><span data-i="f1">international brands handled in the channel</span></div>
-      <div><b data-i="f2b">Both sides</b><span data-i="f2">distributor and brand protection</span></div>
-      <div><b>PL · EN · DE</b><span data-i="f3">working languages</span></div>
+      <div><b data-i="fa">13 yrs</b><span data-i="fa_s">in European branded wholesale</span></div>
+      <div><b>60+</b><span data-i="fb_s">international brands in the channel</span></div>
+      <div><b>PL · EN · DE</b><span data-i="fc_s">working languages</span></div>
+      <div><b data-i="fd">Katowice</b><span data-i="fd_s">Silesia, southern Poland</span></div>
     </div>
   </section>
 
-  <section class="center" id="brands" aria-labelledby="b-h">
-    <h2 id="b-h" class="rv" data-i="b_h">From the border to the shelf.</h2>
-    <p class="body rv" data-i="b_b">You ship to one company in Poland. We handle everything after that, and report back every month.</p>
-    <div class="route" id="route">
-      <ol>
-        <li><b data-i="r1">Import</b><span data-i="r1s">Customs and excise</span></li>
-        <li><b data-i="r2">Compliance</b><span data-i="r2s">Polish labels and GPSR file</span></li>
-        <li><b data-i="r3">Warehouse</b><span data-i="r3s">Stock held in Poland</span></li>
-        <li><b data-i="r4">Retail</b><span data-i="r4s">Selected shops and online</span></li>
-        <li><b data-i="r5">Control</b><span data-i="r5s">Prices and marketplaces watched</span></li>
-      </ol>
+  <section class="white center" id="services" aria-labelledby="s-h">
+    <p class="k rv" data-i="s_k">What we do for a brand</p>
+    <h2 id="s-h" class="rv" data-i="s_h">Sales, marketing, logistics and service.</h2>
+    <p class="lead rv" data-i="s_lead">Everything a brand needs to sell in Poland without opening an office here.</p>
+    <div class="grid4" style="text-align:left">
+      <article class="cap-card rv" style="background:var(--bg)"><h3 data-i="c1h">Sales</h3><p data-i="c1p">We open and manage the accounts and keep the shelf filled.</p>
+        <ul><li data-i="c1a">Retail and online accounts opened and managed</li><li data-i="c1b">Official brand store on Polish marketplaces</li><li data-i="c1c">Professional and institutional buyers</li></ul></article>
+      <article class="cap-card rv" style="background:var(--bg)"><h3 data-i="c2h">Marketing</h3><p data-i="c2p">Polish content and presence where the buyers are.</p>
+        <ul><li data-i="c2a">Polish product pages, photos and copy</li><li data-i="c2b">Social media, specialist media, influencers</li><li data-i="c2c">Shows, events and trade fairs</li></ul></article>
+      <article class="cap-card rv" style="background:var(--bg)"><h3 data-i="c3h">Logistics and compliance</h3><p data-i="c3p">The product arrives legal, labelled and ready to ship.</p>
+        <ul><li data-i="c3a">Import, customs and excise</li><li data-i="c3b">Polish labels, manuals and GPSR file</li><li data-i="c3c">Stock in Poland, fast delivery to shops</li></ul></article>
+      <article class="cap-card rv" style="background:var(--bg)"><h3 data-i="c4h">Service and reporting</h3><p data-i="c4p">Customers get Polish support. You get clear numbers.</p>
+        <ul><li data-i="c4a">Warranty, returns and spare parts in Polish</li><li data-i="c4b">Monthly sell-in and sell-out report</li><li data-i="c4c">Marketplace and price monitoring</li></ul></article>
     </div>
   </section>
 
-  <div class="tiles" id="retail">
-    <article class="tile t1 rv">
-      <p class="k" data-i="t1k">For brands</p>
-      <h2 data-i="t1h">One partner for Poland.</h2>
-      <p class="body" data-i="t1b">Import, sales and channel protection under one contract, with the terms agreed in writing before the first order.</p>
-      <div class="links"><a href="mailto:wg@gudaja.pl?subject=Brand%20distribution%20in%20Poland" data-i="t1l">Start a conversation</a></div>
-      <ul class="list">
-        <li data-i-li="1"><b data-i="t1a">Market check</b><span data-i="t1as">before any contract</span></li>
-        <li><b data-i="t1c">Monthly report</b><span data-i="t1cs">sell-in, sell-out, prices</span></li>
-        <li><b data-i="t1d">Recommended prices</b><span data-i="t1ds">within EU competition law</span></li>
-      </ul>
-    </article>
-    <article class="tile t2 rv">
-      <p class="k" data-i="t2k">For retailers</p>
-      <h2 data-i="t2h">Stock from the official source.</h2>
-      <p class="body" data-i="t2b">Authorised stock, Polish invoices and documents, and a supplier who answers the phone.</p>
-      <div class="links"><a href="mailto:wg@gudaja.pl?subject=Retail%20partnership" data-i="t2l">Become a partner</a></div>
-      <div class="art"><img src="gd-mark.png" alt="" width="502" height="206" loading="lazy" style="width:min(70%,360px)"></div>
-    </article>
-  </div>
-
-  <section class="cat center" aria-labelledby="c-h">
-    <p class="k rv" data-i="c_k">First category</p>
-    <h2 id="c-h" class="rv" data-i="c_h">Pet travel and safety.</h2>
-    <p class="body rv" data-i="c_b">Equipment that keeps dogs safe on the road, for owners who will pay for it. Further premium categories will follow, one at a time.</p>
+  <section class="center" id="channels" aria-labelledby="ch-h">
+    <p class="k rv" data-i="ch_k">Where we sell</p>
+    <h2 id="ch-h" class="rv" data-i="ch_h">Every channel your buyers use.</h2>
+    <p class="lead rv" data-i="ch_lead">Each brand gets its own channel plan, built around who actually buys it.</p>
+    <div class="channels" style="text-align:left">
+      <div class="ch rv"><h3 data-i="ch1">Specialist retail</h3><p data-i="ch1p">Independent and chain shops that know the category and can explain a premium product.</p></div>
+      <div class="ch rv"><h3 data-i="ch2">Online marketplaces</h3><p data-i="ch2p">Official brand stores on the platforms Polish customers use most, run and priced by us.</p></div>
+      <div class="ch rv"><h3 data-i="ch3">Online retailers</h3><p data-i="ch3p">Selected e-commerce partners with good product pages and real customer service.</p></div>
+      <div class="ch rv"><h3 data-i="ch4">Professional buyers</h3><p data-i="ch4p">Clubs, breeders, services and companies that buy for their own use, often in volume.</p></div>
+      <div class="ch rv"><h3 data-i="ch5">Events and communities</h3><p data-i="ch5p">Shows, trade fairs and enthusiast communities, where premium products are seen and tried.</p></div>
+    </div>
   </section>
 
-  <section class="quote center" aria-label="Quote">
-    <blockquote class="rv" data-i="q">“Thirteen years running distribution from the inside. That is the basis for the work.”</blockquote>
-    <cite class="rv" translate="no">Wojciech Gudaja</cite>
+  <section class="white center" id="process" aria-labelledby="p-h">
+    <p class="k rv" data-i="p_k">Working together</p>
+    <h2 id="p-h" class="rv" data-i="p_h">How a partnership starts.</h2>
+    <div class="steps" style="text-align:left">
+      <div class="step rv"><h3 data-i="p1">Introduction</h3><p data-i="p1p">A call about the brand, its markets and what it needs from Poland.</p></div>
+      <div class="step rv"><h3 data-i="p2">Market plan</h3><p data-i="p2p">Prices, channels, first partners and a sales target for year one.</p></div>
+      <div class="step rv"><h3 data-i="p3">First order</h3><p data-i="p3p">Opening stock, demo units, Polish labels and materials.</p></div>
+      <div class="step rv"><h3 data-i="p4">Launch and growth</h3><p data-i="p4p">Accounts opened, campaigns live, results reported every month.</p></div>
+    </div>
   </section>
 
-  <section class="contact center" id="contact" aria-labelledby="k-h">
-    <h2 id="k-h" class="rv" data-i="k_h">Bring your brand to Poland.</h2>
-    <a class="mail rv" href="mailto:wg@gudaja.pl?subject=Brand%20distribution%20in%20Poland" translate="no">wg@gudaja.pl</a>
-    <div class="meta rv">
+  <section class="center" id="portfolio" aria-labelledby="pf-h">
+    <p class="k rv" data-i="pf_k">Portfolio</p>
+    <h2 id="pf-h" class="rv" data-i="pf_h">One brand per category.</h2>
+    <p class="lead rv" data-i="pf_lead">We build a portfolio of brands that never compete with each other, so each gets full attention.</p>
+    <div class="port" style="text-align:left">
+      <div class="pc on rv"><span class="st" data-i="pf1s">In talks</span><div><h3 data-i="pf1">Pet travel and safety</h3><p data-i="pf1p">Equipment that keeps dogs safe on the road.</p></div></div>
+      <div class="pc rv"><span class="st" data-i="pfo">Open to brands</span><div><h3 data-i="pf2">Outdoor and active</h3><p data-i="pf2p">Gear that is used hard and bought once.</p></div></div>
+      <div class="pc rv"><span class="st" data-i="pfo">Open to brands</span><div><h3 data-i="pf3">Home and design</h3><p data-i="pf3p">Products for the home with a reason to cost more.</p></div></div>
+    </div>
+  </section>
+
+  <section class="dark center" id="resellers" aria-labelledby="rs-h">
+    <p class="k rv" style="color:#ff4d63" data-i="rs_k">For resellers</p>
+    <h2 id="rs-h" class="rv" data-i="rs_h">Stock our brands.</h2>
+    <p class="lead rv" data-i="rs_lead">Shops, online stores and professional buyers in Poland can apply for an account.</p>
+    <div class="grid4" style="text-align:left">
+      <article class="cap-card rv"><h3 data-i="rs1">Official stock</h3><p data-i="rs1p">Every unit from the brand, with a warranty valid in Poland.</p></article>
+      <article class="cap-card rv"><h3 data-i="rs2">Polish terms</h3><p data-i="rs2p">Invoices in PLN, Polish documents and payment terms.</p></article>
+      <article class="cap-card rv"><h3 data-i="rs3">Sales support</h3><p data-i="rs3p">Product training, demo units and point-of-sale materials.</p></article>
+      <article class="cap-card rv"><h3 data-i="rs4">Fast delivery</h3><p data-i="rs4p">Stock held in Poland and shipped quickly to your shop.</p></article>
+    </div>
+    <div class="actions rv"><a class="btn btn-red" href="#apply" data-i="rs_b">Apply for a reseller account</a></div>
+  </section>
+
+  <section class="white" id="about" aria-labelledby="ab-h">
+    <div class="founder">
+      <img class="rv" src="portrait-wide-1200.jpg" alt="Wojciech Gudaja, founder of Gudaja Distribution" width="1200" height="589" decoding="async">
+      <div class="txt">
+        <p class="k rv" data-i="ab_k">Who you work with</p>
+        <h2 id="ab-h" class="rv" translate="no">Wojciech Gudaja</h2>
+        <p class="who rv" data-i="ab_r">Founder</p>
+        <p class="b rv" data-i="ab_p1">Thirteen years inside European branded wholesale, working with more than 60 international brands across Central and Eastern Europe.</p>
+        <p class="b rv" data-i="ab_p2">He knows how a brand is sold in this region, and how it loses value when distribution goes wrong. Gudaja Distribution is built on both.</p>
+        <p class="rv"><a class="more" href="https://www.linkedin.com/in/wojciechgudaja" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="center" id="apply" aria-labelledby="ap-h">
+    <h2 id="ap-h" class="rv" data-i="ap_h">Let’s talk.</h2>
+    <p class="lead rv" data-i="ap_lead">Tell us who you are. We reply personally.</p>
+    <div class="forms" style="text-align:left">
+      <form class="form rv" action="mailto:wg@gudaja.pl?subject=Brand%20partnership" method="post" enctype="text/plain">
+        <h3 data-i="fb_h">For brands</h3>
+        <p class="note" data-i="fb_n">Distribution in Poland.</p>
+        <div class="two">
+          <div class="field"><label for="b-name" data-i="l_name">Name</label><input id="b-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="b-email">Email</label><input id="b-email" name="email" type="email" autocomplete="email" spellcheck="false" required></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="b-brand" data-i="l_brand">Brand</label><input id="b-brand" name="brand" autocomplete="organization" required></div>
+          <div class="field"><label for="b-web" data-i="l_web">Website</label><input id="b-web" name="website" type="url" inputmode="url" autocomplete="url" spellcheck="false"></div>
+        </div>
+        <div class="field"><label for="b-msg" data-i="l_bmsg">Markets you sell in today</label><textarea id="b-msg" name="message"></textarea></div>
+        <button class="btn btn-red" type="submit" data-i="fb_b">Send to Gudaja Distribution</button>
+      </form>
+      <form class="form rv" action="mailto:wg@gudaja.pl?subject=Reseller%20application" method="post" enctype="text/plain">
+        <h3 data-i="fr_h">For resellers</h3>
+        <p class="note" data-i="fr_n">Shops, online stores and professional buyers in Poland.</p>
+        <div class="two">
+          <div class="field"><label for="r-name" data-i="l_name">Name</label><input id="r-name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="r-email">Email</label><input id="r-email" name="email" type="email" autocomplete="email" spellcheck="false" required></div>
+        </div>
+        <div class="two">
+          <div class="field"><label for="r-co" data-i="l_co">Company</label><input id="r-co" name="company" autocomplete="organization" required></div>
+          <div class="field"><label for="r-nip" data-i="l_nip">NIP</label><input id="r-nip" name="nip" inputmode="numeric" autocomplete="off"></div>
+        </div>
+        <div class="field"><label for="r-type" data-i="l_type">Type of business</label>
+          <select id="r-type" name="type"><option data-i="o1">Shop</option><option data-i="o2">Online store</option><option data-i="o3">Professional buyer</option><option data-i="o4">Other</option></select></div>
+        <button class="btn btn-line" type="submit" data-i="fr_b">Apply for an account</button>
+      </form>
+    </div>
+    <div class="contact-line rv">
+      <a href="mailto:wg@gudaja.pl" translate="no">wg@gudaja.pl</a>
       <a href="tel:+48728985426">+48 728 985 426</a>
-      <a href="https://www.linkedin.com/in/wojciechgudaja" target="_blank" rel="noopener">LinkedIn</a>
-      <span data-i="k_loc">Katowice, Poland</span>
+      <span data-i="loc">Katowice, Poland</span>
     </div>
   </section>
 </main>
 
 <footer>
-  <span>© 2026 Gudaja Distribution</span>
+  <span>© 2026 Gudaja Distribution · <span data-i="loc">Katowice, Poland</span></span>
+  <!-- add company details here: full legal name, NIP, KRS/CEIDG, registered address -->
   <a href="/" data-i="ft">Gudaja distribution control advisory</a>
 </footer>
 
 <script>
 const PL={
-  skip:"Przejdź do treści",n1:"Dla marek",n2:"Dla sklepów",n3:"O firmie",n4:"Kontakt",
-  sub:"Marki premium, importowane i sprzedawane w Polsce.",l1:"Porozmawiajmy",l2:"Jak to działa",
-  years:"13 lat",years_s:"w europejskiej dystrybucji markowej.",
-  years_b:"Wojciech Gudaja prowadził dystrybucję w Europie Środkowo-Wschodniej od środka, a potem doradzał markom, jak utrzymać nad nią kontrolę. Gudaja Distribution łączy jedno i drugie w jednej firmie.",
-  f1:"międzynarodowych marek w kanale sprzedaży",f2b:"Obie strony",f2:"dystrybutor i ochrona marki",f3:"języki pracy",
-  b_h:"Od granicy do półki.",b_b:"Wysyłasz towar do jednej firmy w Polsce. Całą resztą zajmujemy się my i co miesiąc raportujemy.",
-  r1:"Import",r1s:"Cło i akcyza",r2:"Zgodność",r2s:"Polskie etykiety i GPSR",r3:"Magazyn",r3s:"Towar w Polsce",r4:"Sprzedaż",r4s:"Wybrane sklepy i online",r5:"Kontrola",r5s:"Ceny i marketplace pod obserwacją",
-  t1k:"Dla marek",t1h:"Jeden partner na Polskę.",t1b:"Import, sprzedaż i ochrona kanału w jednej umowie, z warunkami spisanymi przed pierwszym zamówieniem.",t1l:"Zacznij rozmowę",
-  t1a:"Analiza rynku",t1as:"przed umową",t1c:"Raport miesięczny",t1cs:"sell-in, sell-out, ceny",t1d:"Ceny rekomendowane",t1ds:"zgodnie z prawem UE",
-  t2k:"Dla sklepów",t2h:"Towar z oficjalnego źródła.",t2b:"Autoryzowany towar, polskie faktury i dokumenty oraz dostawca, który odbiera telefon.",t2l:"Zostań partnerem",
-  c_k:"Pierwsza kategoria",c_h:"Podróże i bezpieczeństwo psów.",c_b:"Sprzęt, który chroni psa w samochodzie, dla właścicieli gotowych za to zapłacić. Kolejne kategorie premium dołączą po kolei.",
-  q:"„Trzynaście lat prowadzenia dystrybucji od środka. Na tym opiera się ta praca.”",
-  k_h:"Wprowadź swoją markę do Polski.",k_loc:"Katowice, Polska",ft:"Gudaja doradztwo w kontroli dystrybucji"
+  skip:"Przejdź do treści",n1:"Usługi",n2:"Kanały",n3:"Portfolio",n4:"Sprzedawcy",n5:"O nas",n6:"Kontakt",
+  h_k:"Dystrybucja marek premium w Polsce",h1:"Twoja marka, dobrze sprzedawana w Polsce.",
+  h_lead:"Importujemy, promujemy i sprzedajemy marki premium przez polskie sklepy specjalistyczne, marketplace i klientów profesjonalnych. Wysyłasz towar do jednej firmy. Resztą zajmujemy się my.",
+  h_b1:"Współpraca dla marek",h_b2:"Zostań sprzedawcą",
+  r1:"Import",r1s:"Cło, akcyza, VAT",r2:"Zgodność",r2s:"Polskie etykiety, instrukcje, GPSR",r3:"Magazyn",r3s:"Towar w Polsce",r4:"Sprzedaż",r4s:"Sklepy, marketplace, B2B",r5:"Serwis",r5s:"Gwarancja, zwroty, części",
+  r_cap:"Jeden polski partner na każdym etapie po wyjściu towaru z Twojego magazynu.",
+  fa:"13 lat",fa_s:"w europejskiej dystrybucji markowej",fb_s:"międzynarodowych marek w kanale",fc_s:"języki pracy",fd:"Katowice",fd_s:"Śląsk, południe Polski",
+  s_k:"Co robimy dla marki",s_h:"Sprzedaż, marketing, logistyka i serwis.",s_lead:"Wszystko, czego marka potrzebuje, by sprzedawać w Polsce bez otwierania tu biura.",
+  c1h:"Sprzedaż",c1p:"Otwieramy i prowadzimy konta oraz dbamy o pełną półkę.",c1a:"Konta w sklepach i online, otwierane i prowadzone",c1b:"Oficjalny sklep marki na polskich marketplace",c1c:"Klienci profesjonalni i instytucjonalni",
+  c2h:"Marketing",c2p:"Polskie treści i obecność tam, gdzie są kupujący.",c2a:"Polskie karty produktów, zdjęcia i opisy",c2b:"Social media, media branżowe, influencerzy",c2c:"Wystawy, wydarzenia i targi",
+  c3h:"Logistyka i zgodność",c3p:"Produkt trafia na rynek legalnie, oznakowany i gotowy do wysyłki.",c3a:"Import, cło i akcyza",c3b:"Polskie etykiety, instrukcje i dokumentacja GPSR",c3c:"Towar w Polsce, szybka dostawa do sklepów",
+  c4h:"Serwis i raporty",c4p:"Klienci dostają polską obsługę. Ty dostajesz jasne liczby.",c4a:"Gwarancja, zwroty i części zamienne po polsku",c4b:"Miesięczny raport sell-in i sell-out",c4c:"Monitoring marketplace i cen",
+  ch_k:"Gdzie sprzedajemy",ch_h:"W każdym kanale, którego używają Twoi klienci.",ch_lead:"Każda marka dostaje własny plan kanałów, zbudowany wokół tego, kto naprawdę ją kupuje.",
+  ch1:"Handel specjalistyczny",ch1p:"Sklepy niezależne i sieciowe, które znają kategorię i potrafią wytłumaczyć produkt premium.",
+  ch2:"Marketplace",ch2p:"Oficjalne sklepy marki na platformach, z których Polacy korzystają najczęściej, prowadzone i wyceniane przez nas.",
+  ch3:"Sklepy internetowe",ch3p:"Wybrani partnerzy e-commerce z dobrymi kartami produktów i prawdziwą obsługą klienta.",
+  ch4:"Klienci profesjonalni",ch4p:"Kluby, hodowcy, służby i firmy kupujące na własny użytek, często w większych ilościach.",
+  ch5:"Wydarzenia i społeczności",ch5p:"Wystawy, targi i społeczności pasjonatów, gdzie produkty premium można zobaczyć i wypróbować.",
+  p_k:"Współpraca",p_h:"Jak zaczyna się współpraca.",p1:"Rozmowa",p1p:"O marce, jej rynkach i tym, czego potrzebuje w Polsce.",p2:"Plan rynkowy",p2p:"Ceny, kanały, pierwsi partnerzy i cel sprzedaży na pierwszy rok.",p3:"Pierwsze zamówienie",p3p:"Towar startowy, egzemplarze pokazowe, polskie etykiety i materiały.",p4:"Start i rozwój",p4p:"Otwarte konta, aktywne kampanie, wyniki raportowane co miesiąc.",
+  pf_k:"Portfolio",pf_h:"Jedna marka w kategorii.",pf_lead:"Budujemy portfolio marek, które ze sobą nie konkurują, więc każda dostaje pełną uwagę.",
+  pf1s:"W rozmowach",pf1:"Podróże i bezpieczeństwo psów",pf1p:"Sprzęt, który chroni psa w samochodzie.",pfo:"Otwarta dla marek",pf2:"Outdoor i aktywność",pf2p:"Sprzęt używany intensywnie i kupowany raz.",pf3:"Dom i design",pf3p:"Produkty do domu, które mają powód, by kosztować więcej.",
+  rs_k:"Dla sprzedawców",rs_h:"Sprzedawaj nasze marki.",rs_lead:"Sklepy, sklepy internetowe i klienci profesjonalni w Polsce mogą złożyć wniosek o konto.",
+  rs1:"Oficjalny towar",rs1p:"Każda sztuka od marki, z gwarancją ważną w Polsce.",rs2:"Polskie warunki",rs2p:"Faktury w PLN, polskie dokumenty i terminy płatności.",rs3:"Wsparcie sprzedaży",rs3p:"Szkolenia produktowe, egzemplarze pokazowe i materiały do sklepu.",rs4:"Szybka dostawa",rs4p:"Towar w Polsce, szybko wysyłany do Twojego sklepu.",rs_b:"Złóż wniosek o konto",
+  ab_k:"Z kim współpracujesz",ab_r:"Założyciel",ab_p1:"Trzynaście lat w europejskiej dystrybucji markowej, ponad 60 międzynarodowych marek w Europie Środkowo-Wschodniej.",
+  ab_p2:"Wie, jak sprzedaje się markę w tym regionie i jak traci ona wartość, gdy dystrybucja idzie źle. Gudaja Distribution opiera się na jednym i drugim.",
+  ap_h:"Porozmawiajmy.",ap_lead:"Napisz, kim jesteś. Odpowiadamy osobiście.",
+  fb_h:"Dla marek",fb_n:"Dystrybucja w Polsce.",l_name:"Imię i nazwisko",l_brand:"Marka",l_web:"Strona internetowa",l_bmsg:"Rynki, na których dziś sprzedajesz",fb_b:"Wyślij do Gudaja Distribution",
+  fr_h:"Dla sprzedawców",fr_n:"Sklepy, sklepy internetowe i klienci profesjonalni w Polsce.",l_co:"Firma",l_nip:"NIP",l_type:"Rodzaj działalności",o1:"Sklep",o2:"Sklep internetowy",o3:"Klient profesjonalny",o4:"Inne",fr_b:"Złóż wniosek o konto",
+  loc:"Katowice, Polska",ft:"Gudaja doradztwo w kontroli dystrybucji"
 };
-const EN={};document.querySelectorAll('[data-i]').forEach(e=>EN[e.dataset.i]=e.textContent);
+const EN={};document.querySelectorAll('[data-i]').forEach(e=>{if(!(e.dataset.i in EN))EN[e.dataset.i]=e.textContent});
 let cur='en';const btn=document.getElementById('lang');
 function setLang(l){cur=l;const d=l==='pl'?PL:EN;document.querySelectorAll('[data-i]').forEach(e=>{if(d[e.dataset.i]!=null)e.textContent=d[e.dataset.i]});
   document.documentElement.lang=l;btn.textContent=l==='pl'?'English':'Polski';btn.setAttribute('aria-label',l==='pl'?'Switch language to English':'Zmień język na polski');try{localStorage.setItem('gd_lang',l)}catch(e){}}

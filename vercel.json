@@ -1,21 +1,58 @@
 {
   "cleanUrls": false,
   "trailingSlash": false,
-  "rewrites": [
-    { "source": "/szkolenie", "destination": "/training.html" },
-    { "source": "/training", "destination": "/training.html" },
-    { "source": "/schulung", "destination": "/training.html" }
-  ],
   "headers": [
     {
       "source": "/(.*)",
       "headers": [
-        { "key": "X-Content-Type-Options", "value": "nosniff" },
-        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
-        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
-        { "key": "Strict-Transport-Security", "value": "max-age=63072000; includeSubDomains; preload" },
-        { "key": "Permissions-Policy", "value": "geolocation=(), microphone=(), camera=()" }
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "X-Frame-Options",
+          "value": "SAMEORIGIN"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "geolocation=(), microphone=(), camera=()"
+        }
       ]
+    }
+  ],
+  "redirects": [
+    {
+      "source": "/szkolenie",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/training",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/schulung",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/training.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/GUDAJA_Training_Program.pdf",
+      "destination": "/",
+      "permanent": true
     }
   ]
 }
